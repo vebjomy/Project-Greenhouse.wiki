@@ -7,8 +7,8 @@
 
 ## 🕒 Scrum Meetings
 - [Overview](Documentation/Scrum_Meetings/Scrum_Overview)
+- [2025-10-03](Documentation/Scrum_Meetings/2025-10-03)
 - [2025-10-07](Documentation/Scrum_Meetings/2025-10-07)
-- [2025-10-14](Documentation/Scrum_Meetings/2025-10-14)
 - [➕ Add New Meeting](Documentation/Scrum_Meetings/Scrum_Overview#how-to-add-new-meeting)
 
 ## 📅 Scrum Meeting Reports
