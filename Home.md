@@ -1,7 +1,7 @@
 # 🌿 Smart Greenhouse Network System
 
 **Course:** IDATA2304 – Computer Communication and Network Programming  
-**Team:** [Your Team Name]  
+**Team:** [Group 7]  
 **Semester:** Fall 2025  
 **University:** NTNU Ålesund  
 
@@ -32,13 +32,13 @@ A **Control Panel** will allow users to monitor environmental data and send cont
 ---
 
 ## 👥 Team Members
-| Name | Role | Responsibilities |
-|------|------|------------------|
-| [Name 1] | Scrum Master | Team coordination, documentation |
-| [Name 2] | Developer | Node and protocol implementation |
-| [Name 3] | Developer | Server and message handling |
-| [Name 4] | Developer | GUI / Control Panel |
-| [Name 5] | QA / Tester | Testing and verification |
+| Name | Role |
+|------|------|
+| [Vebjørn Otneim Myklebust] | Scrum Master/Developer |
+| [Dymitri Daniel Thorgeirsson] | Developer |
+| [Eyob Mengsteab Berhane] | Developer |
+| [Arkadii Navrotskyi] | Developer |
+
 
 ---
 
