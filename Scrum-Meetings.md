@@ -7,9 +7,8 @@ Each meeting has its own dedicated page with the full agenda and report.
 
 | Date | Type | Summary | Link |
 |------|------|----------|------|
-| 07.10.2025 | Planning | Discussed sensors, architecture, and node structure | [Meeting 07.10.2025](../wiki/Documentation/Scrum-Meetings/Meeting-07-10-2025) |
-| 10.10.2025 | Sprint 1 Review | Reviewed first prototype and TCP communication | [Meeting 10.10.2025](../wiki/Documentation/Scrum-Meetings/Meeting-10-10-2025) |
-| 14.10.2025 | Sprint 2 Planning | Planned sensor simulation and actuator commands | [Meeting 14.10.2025](../wiki/Documentation/Scrum-Meetings/Meeting-14-10-2025) |
+| 07.10.2025 | Planning | Discussed sensors, architecture, and node structure | [Meeting 03.10.2025](../wiki/Documentation/Scrum-Meetings/Meeting-03-10-2025) |
+| 10.10.2025 | Sprint 1 Review | Reviewed first prototype and TCP communication | [Meeting 07.10.2025](../wiki/Documentation/Scrum-Meetings/Meeting-07-10-2025) |
 
 ---
 
