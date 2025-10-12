@@ -19,10 +19,9 @@ Explains the system architecture, roles, and communication model between nodes, 
 Defines message types, payload structure, communication flow, error handling, and reliability mechanisms.
 
 ### 📅 Scrum Meetings
-Stores **meeting invitations** and **meeting reports** for every Scrum session.
+[Meeting-03-10-2025](https://github.com/vebjomy/Project-Greenhouse/wiki/Meeting%E2%80%9003%E2%80%9010%E2%80%902025)
 
-### 🚀 Sprint Reports
-Each sprint has its own report summarizing goals, progress, and results.
+
 
 ---
 
