@@ -7,7 +7,7 @@ This section contains all project-related documentation, including architecture,
 ## 📑 Table of Contents
 - [Project Overview](../wiki/Documentation/Project-Overview)
 - [Protocol Specification](../wiki/Documentation/Protocol-Specification)
-- [Scrum Meetings](../wiki/Documentation/Scrum-Meetings)
+- [Scrum Meetings](../wiki/Documentation-Scrum-Meetings)
 - [Sprint Reports](../wiki/Documentation/Sprint-Reports)
 
 ---
