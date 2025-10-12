@@ -19,6 +19,11 @@ Defines message types, payload structure, communication flow, error handling, an
 
 ### 📅 Scrum Meetings
 [Meeting-03-10-2025](https://github.com/vebjomy/Project-Greenhouse/wiki/Meeting%E2%80%9003%E2%80%9010%E2%80%902025)
+| Date | Type | Summary | Link |
+|------|------|----------|------|
+| [03.10.2025](../wiki/Meeting-03-10-2025) | Planning | Finalized GitHub structure |
+| [07.10.2025](../wiki/Meeting-07-10-2025) | Planning | Sensors & architecture |
+| [10.10.2025](../wiki/Meeting-10-10-2025) | Sprint 1 Review | Tested prototype |
 
 
 
