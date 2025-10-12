@@ -1,7 +1,7 @@
 # 🌿 Smart Greenhouse Network System
 
 **Course:** IDATA2304 – Computer Communication and Network Programming  
-**Team:** [Group 7]  
+**Team:** Project group 7 
 **Semester:** Fall 2025  
 **University:** NTNU Ålesund  
 
@@ -34,10 +34,10 @@ A **Control Panel** will allow users to monitor environmental data and send cont
 ## 👥 Team Members
 | Name | Role |
 |------|------|
-| [Vebjørn Otneim Myklebust] | Scrum Master/Developer |
-| [Dymitri Daniel Thorgeirsson] | Developer |
-| [Eyob Mengsteab Berhane] | Developer |
-| [Arkadii Navrotskyi] | Developer |
+| Vebjørn Otneim Myklebust | Scrum Master/Developer |
+| Dymitri Daniel Thorgeirsson | Developer |
+| Eyob Mengsteab Berhane | Developer |
+| Arkadii Navrotskyi | Developer |
 
 
 ---
