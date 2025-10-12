@@ -18,8 +18,8 @@ Explains the system architecture, roles, and communication model between nodes, 
 Defines message types, payload structure, communication flow, error handling, and reliability mechanisms.
 
 ### 📅 Scrum Meetings
--[Meeting-03-10-2025](https://github.com/vebjomy/Project-Greenhouse/wiki/Meeting%E2%80%9003%E2%80%9010%E2%80%902025)
--[Meeting‐07‐10‐2025](https://github.com/vebjomy/Project-Greenhouse/wiki/Meeting%E2%80%9007%E2%80%9010%E2%80%902025)
+- [Meeting-03-10-2025](https://github.com/vebjomy/Project-Greenhouse/wiki/Meeting%E2%80%9003%E2%80%9010%E2%80%902025)
+- [Meeting‐07‐10‐2025](https://github.com/vebjomy/Project-Greenhouse/wiki/Meeting%E2%80%9007%E2%80%9010%E2%80%902025)
 
 
 
