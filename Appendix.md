@@ -25,8 +25,8 @@ Add diagrams here:
 | Name 1 | Node simulation |
 | Name 2 | Control panel |
 | Name 3 | Server & protocol |
-| Name 4 | Testing |
-| Name 5 | Documentation |
+| Name 4 | Testing, Documentation |
+
 
 ---
 
