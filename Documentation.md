@@ -19,7 +19,7 @@ Explains the system architecture, roles, and communication model between nodes, 
 Defines message types, payload structure, communication flow, error handling, and reliability mechanisms.
 
 ### 📅 Scrum Meetings
-Stores **meeting invitations (møteinnkalling)** and **meeting reports (møtereferat)** for every Scrum session.
+Stores **meeting invitations** and **meeting reports** for every Scrum session.
 
 ### 🚀 Sprint Reports
 Each sprint has its own report summarizing goals, progress, and results.
