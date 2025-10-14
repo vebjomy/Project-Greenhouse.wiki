@@ -17,8 +17,10 @@ A **Control Panel** will allow users to monitor environmental data and send cont
 ---
 
 ## 🧩 System Overview
+Each **sensor node** generates simulated data (temperature, humidity, light level, pH level) and sends it to the **control panel node**, which can also send commands back to control actuators (water pumps, fans, window openers, CO2 generators).
+
 - **Sensor/Actuator Nodes** simulate physical devices (temperature, humidity, light, etc.).  
-- **Broker Server** manages communication and distributes messages between nodes and control panels.  
+- **Server** manages communication and distributes messages between nodes and control panels.  
 - **Control Panel Node** acts as a user interface for monitoring and controlling the system.  
 
 ---
