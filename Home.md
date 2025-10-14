@@ -34,10 +34,10 @@ A **Control Panel** will allow users to monitor environmental data and send cont
 ## 👥 Team Members
 | Name | Role |
 |------|------|
-| Vebjørn Otneim Myklebust | Scrum Master/Developer |
+| Vebjørn Otneim Myklebust | Developer |
 | Dymitri Daniel Thorgeirsson | Developer |
 | Eyob Mengsteab Berhane | Developer |
-| Arkadii Navrotskyi | Developer |
+| Arkadii Navrotskyi | Scum Master/Developer |
 
 
 ---
