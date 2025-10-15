@@ -18,7 +18,7 @@ Explains the system architecture, roles, and communication model between nodes, 
 Defines message types, payload structure, communication flow, error handling, and reliability mechanisms.
 
 ### 📅 Scrum Meetings
-- [Scrum Meetings](https://github.com/vebjomy/Project-Greenhouse/wiki/Scrum-Meetings)
+- [Scrum Overview](https://github.com/vebjomy/Project-Greenhouse/wiki/Scrum-Meetings)
 
 
 
