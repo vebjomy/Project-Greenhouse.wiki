@@ -2,8 +2,27 @@
 
 **Course:** IDATA2304 – Computer Communication and Network Programming  
 **Team:** Project group 7 
-**Semester:** Fall 2025  
-**University:** NTNU Ålesund  
+
+Welcome to the **Smart Greenhouse Network System** project!  
+This project is part of the **IDATA2304 – Computer Communication and Network Programming** course at **NTNU Ålesund**.
+
+The project focuses on designing and implementing a **networked smart farming system** that simulates real-world greenhouse monitoring and control.  
+Our solution consists of **sensor/actuator nodes** and **control-panel nodes** communicating over the Internet via a custom **TCP-based application-layer protocol**.
+
+---
+
+### 🎯 Key Objectives
+- Develop a **custom communication protocol** between nodes.
+- Simulate realistic **sensor and actuator behavior**.
+- Visualize greenhouse data through a simple **GUI interface**.
+- Ensure scalability for multiple nodes and sensor types.
+- Apply clean-code and professional development practices using Git.
+
+---
+
+> “Smart control, efficient growth.”
+
+
 
 ---
 
@@ -12,16 +31,51 @@ The goal of this project is to design and implement a **distributed greenhouse c
 The system will consist of several **nodes**, each representing a small environment with various **sensors** and **actuators**.  
 All nodes will communicate using a **custom application-layer protocol** built on **TCP** (and optionally UDP).
 
-A **Control Panel** will allow users to monitor environmental data and send control commands to actuators in real time.
+A **Control Panel** will allow farmers to monitor environmental data and send control commands to actuators in real time.
+
+### 🌱 What We Aim to Achieve
+- Build a **TCP-based communication protocol** for exchanging data between nodes.
+- Simulate sensor and actuator behavior through software.
+- Develop a **Control Panel application** to visualize and manage the greenhouse environment.
+- Ensure **scalability**, **reliability**, and **clean code quality**.
+
+### 💻 Core Deliverables
+1. Custom protocol documentation (`protocol.md`)  
+2. Functional code for:
+   - Sensor/actuator nodes  
+   - Control-panel nodes  
+   - Central server  
+3. Sprint reports and project documentation  
+4. Video presentation demonstrating the system
 
 ---
 
 ## 🧩 System Overview
-Each **sensor node** generates simulated data (temperature, humidity, light level, pH level) and sends it to the **control panel node**, which can also send commands back to control actuators (water pumps, fans, window openers, CO2 generators).
+### 🧩 System Architecture
+The system consists of **three main components**:
 
-- **Sensor/Actuator Nodes** simulate physical devices (temperature, humidity, light, etc.).  
-- **Server** manages communication and distributes messages between nodes and control panels.  
-- **Control Panel Node** acts as a user interface for monitoring and controlling the system.  
+| Component | Description |
+|------------|-------------|
+| **Sensor/Actuator Node** | Simulates environmental data such as temperature, humidity, pH, and light intensity. Can receive actuator commands (e.g., open window, start fan). |
+| **Control Panel Node** | Displays sensor data and allows users to send control commands to specific nodes. |
+| **Server Node** | Routes communication between multiple sensors and control panels, logs messages, and ensures scalability. |
+
+### 🌐 Communication
+All communication occurs over **TCP sockets** using a **custom application-layer protocol** designed by the team.  
+The protocol defines how nodes exchange messages, handle errors, and maintain reliable data flow.
+
+### 🧠 Example Data Flow
+1. Sensor node generates simulated data.  
+2. Data is sent to the control panel node via TCP.  
+3. The control panel visualizes the data.  
+4. User sends a command (e.g., turn on heater) back to the sensor node.  
+
+### 🪶 Features
+- Multi-node support  
+- Modular sensor/actuator design  
+- Extensible message format  
+- GUI-based visualization  
+- Clean separation of concerns (MVC) 
 
 ---
 
