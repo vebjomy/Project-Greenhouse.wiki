@@ -7,7 +7,7 @@ This section contains all project-related documentation, including architecture,
 ## 📑 Table of Contents
 - [Project Overview](../wiki/Documentation/Project-Overview)
 - [Protocol Specification](../wiki/Documentation/Protocol-Specification)
-- [Scrum Meetings](../wiki/Documentation-Scrum-Meetings)
+- [Scrum Meetings](../wiki/Scrum-Meetings)
 
 ---
 
@@ -18,8 +18,7 @@ Explains the system architecture, roles, and communication model between nodes, 
 Defines message types, payload structure, communication flow, error handling, and reliability mechanisms.
 
 ### 📅 Scrum Meetings
-- [Meeting-03-10-2025](https://github.com/vebjomy/Project-Greenhouse/wiki/Meeting%E2%80%9003%E2%80%9010%E2%80%902025)
-- [Meeting‐07‐10‐2025](https://github.com/vebjomy/Project-Greenhouse/wiki/Meeting%E2%80%9007%E2%80%9010%E2%80%902025)
+- [Scrum Meetings](https://github.com/vebjomy/Project-Greenhouse/wiki/Scrum-Meetings)
 
 
 
