@@ -12,10 +12,14 @@
 ---
 
 ### 🧭 UML Diagrams
-Add diagrams here:
-- Class diagram  
-- Sequence diagram  
-- Deployment diagram  
+- **Domain Diagram** – Represents entities such as Node, Sensor, Actuator, ControlPanel.  
+<img width="471" height="771" alt="image" src="https://github.com/user-attachments/assets/e7369bf5-e3fa-4f63-82a4-b28e87f93ca3" />
+
+- **Use-Case Diagram** – Shows interactions between farmer (user) and system.  
+- **UML Class Diagram** – Illustrates relationships between major classes in the code.  
+<img width="2131" height="848" alt="uml" src="https://github.com/user-attachments/assets/c0cb3e2d-6abb-4f7d-bd94-cb7e0e956bee" />
+
+- **Sequence Diagram** – Visualizes communication flow between nodes.
 
 ---
 
