@@ -6,7 +6,7 @@
 | **Node** | Device (real or simulated) that holds sensors and actuators |
 | **Sensor** | Component that measures a value (temperature, humidity, etc.) |
 | **Actuator** | Device that performs an action (fan, heater, irrigation valve) |
-| **Broker Server** | Central hub that connects all nodes and panels |
+| **Server** | Central hub that connects all nodes and panels |
 | **Control Panel** | User interface for monitoring and sending commands |
 
 ---
