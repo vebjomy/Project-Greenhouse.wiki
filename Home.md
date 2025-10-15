@@ -95,6 +95,18 @@ The protocol defines how nodes exchange messages, handle errors, and maintain re
 | Eyob Mengsteab Berhane | Developer |
 | Arkadii Navrotskyi | Scum Master/Developer |
 
+### 🧩 Collaboration
+
+Our team collaborates through multiple tools to stay organized and maintain effective communication:
+
+- 💻 **GitHub** – version control, issue tracking, and code review.  
+- 🧠 **Git branching workflow** – each member works on their own branch to prevent merge conflicts.  
+- 💬 **Discord** – used for quick communication, daily discussions, and sharing progress updates.  
+- 🗓 **Scrum meetings** – scheduled weekly to review progress, assign tasks, and plan sprints.  
+- 🧾 **GitHub Wiki** – used for maintaining all documentation, reports, and meeting notes.
+
+> Our workflow ensures transparency, smooth coordination, and consistent progress across all project areas.
+
 
 ---
 
