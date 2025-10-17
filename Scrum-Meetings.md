@@ -98,4 +98,10 @@ Our **goals until Friday** are:
 
 
 
+Next meeting 24.10.2025, kl 10.30
+
+
+
+
+
 **Back to:** [🏠 Home](../wiki/Home)
