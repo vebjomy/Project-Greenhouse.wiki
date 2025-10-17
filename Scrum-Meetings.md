@@ -83,6 +83,18 @@ Our **goals until Friday** are:
 - [ ] Continue writing documentation for the Wiki.  
 - [ ] Ensure all work is done in separate branches to prevent conflicts.
 
+# Meeting-17-10-2025
+
+**Agenda**:
+- server - server logic
+- Server*(TCP protocol)
+- Users (class, username, password, multiclient, database saves in JSON)
+- node logic, unique identification (name or number), remove, add, edit node
+- Sensors and detectors logic (component name)
+- protocol: describe network protocol (getip from client, )
+
+
+
 
 
 **Back to:** [🏠 Home](../wiki/Home)
