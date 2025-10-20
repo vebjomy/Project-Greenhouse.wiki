@@ -16,7 +16,7 @@
 <img width="471" height="771" alt="image" src="https://github.com/user-attachments/assets/e7369bf5-e3fa-4f63-82a4-b28e87f93ca3" />
 
 ### 🎯Use Case Diagram 
-The Use Case Diagram defines the functional requirements and the boundaries of the system by showing the interactions between the main Actors (users/external systems) and the primary Use Cases (goals/functions).
+The Use Case Diagram defines the functional requirements and the boundaries of the system by showing the interactions between the main Actors (users/external systems) and the primary Use Cases (goals/functions).This diagram shows the main functions of the system from the user's (Farmer or System) point of view. Here we identify two main roles (Actor): Farmer (uses the control panel) and Sensor/Executor node (automatically interacts with the server).
 
 <img width="1300" alt="Use Case" src="https://github.com/user-attachments/assets/be3e5892-025f-47d0-a823-4c1d6e9c458d" />
 
