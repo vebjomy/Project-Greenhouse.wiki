@@ -12,7 +12,9 @@
 ---
 
 ### 🧭 UML Diagrams
-- **Domain Diagram** – Represents entities such as Node, Sensor, Actuator, ControlPanel.  
+#### 🧩Domain Diagram
+
+Represents entities such as Node, Sensor, Actuator, ControlPanel.  
 <img width="471" height="771" alt="image" src="https://github.com/user-attachments/assets/e7369bf5-e3fa-4f63-82a4-b28e87f93ca3" />
 
 #### 🎯Use Case Diagram 
