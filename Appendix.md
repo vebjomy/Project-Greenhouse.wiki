@@ -15,7 +15,8 @@
 - **Domain Diagram** – Represents entities such as Node, Sensor, Actuator, ControlPanel.  
 <img width="471" height="771" alt="image" src="https://github.com/user-attachments/assets/e7369bf5-e3fa-4f63-82a4-b28e87f93ca3" />
 
-- **Use-Case Diagram** – Shows interactions between farmer (user) and system.  
+### 🎯Use Case Diagram 
+The Use Case Diagram defines the functional requirements and the boundaries of the system by showing the interactions between the main Actors (users/external systems) and the primary Use Cases (goals/functions).
 
 <img width="1300" alt="Use Case" src="https://github.com/user-attachments/assets/be3e5892-025f-47d0-a823-4c1d6e9c458d" />
 
