@@ -19,12 +19,6 @@
 
 <img width="1300" alt="Use Case" src="https://github.com/user-attachments/assets/be3e5892-025f-47d0-a823-4c1d6e9c458d" />
 
-<img width="1824" height="2080" alt="Use Case  2" src="https://github.com/user-attachments/assets/337afdb4-fdf9-4aca-b784-4bd568502278" />
-
-
-<img width="1824" height="2080" alt="Use Case 3" src="https://github.com/user-attachments/assets/503c9f14-1a3c-4a83-b6b2-5b6eafcbb2dc" />
-
-
 - **UML Class Diagram** – Illustrates relationships between major classes in the code.  
 
 <img src="https://github.com/user-attachments/assets/fa2b2f24-8698-47dc-9797-2e7b17ca1f6c" width="1300px" alt="class diagram exempel" />
