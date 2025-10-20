@@ -17,9 +17,8 @@
 
 - **Use-Case Diagram** – Shows interactions between farmer (user) and system.  
 - **UML Class Diagram** – Illustrates relationships between major classes in the code.  
-<img width="2131" height="848" alt="uml" src="https://github.com/user-attachments/assets/c0cb3e2d-6abb-4f7d-bd94-cb7e0e956bee" />
 
-<img width="1272" height="1328" alt="diagram" src="https://github.com/user-attachments/assets/7de4014c-2cae-4ae0-aa02-84bc7a72c71a" />
+<img width="2960" height="2625" alt="class diagram exempel" src="https://github.com/user-attachments/assets/fa2b2f24-8698-47dc-9797-2e7b17ca1f6c" />
 
 
 
