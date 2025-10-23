@@ -87,6 +87,21 @@ Our **goals until Friday** are:
 
 **Agenda**:
 
+- server - server logic
+
+- Server (TCP protocol)
+
+- Users (class, username, password, multiclient, database saves in JSON)
+
+- node logic, unique identification (name or number), remove, add, edit node
+
+- Sensors and detectors logic (component name)
+
+- protocol: describe network protocol
+
+- Merged GUI into main 
+
+---
 
 We confirmed the Server Logic, focusing on reliability, and established the use of the TCP Protocol for all connections to ensure ordered data transmission.
 
