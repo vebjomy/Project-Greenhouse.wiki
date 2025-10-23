@@ -13,7 +13,7 @@ Our team chose this style because:
 
 We opted for the Scrum framework and its meetings to promote daily transparency, rapid problem identification, and quick adaptation in a focused, time-efficient manner.
 
-## 👥 Team Members
+👥 Team Members
 | Name | Role |
 |------|------|
 | Vebjørn Otneim Myklebust | Developer |
