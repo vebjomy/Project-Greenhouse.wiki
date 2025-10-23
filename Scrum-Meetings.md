@@ -13,7 +13,15 @@ Our team chose this style because:
 
 We opted for the Scrum framework and its meetings to promote daily transparency, rapid problem identification, and quick adaptation in a focused, time-efficient manner.
 
+## 👥 Team Members
+| Name | Role |
+|------|------|
+| Vebjørn Otneim Myklebust | Developer |
+| Dymitri Daniel Thorgeirsson | Developer |
+| Eyob Mengsteab Berhane | Developer |
+| Arkadii Navrotskyi | Scum Master/Developer |
 
+---
 
 # Meeting-03-10-2025
 
