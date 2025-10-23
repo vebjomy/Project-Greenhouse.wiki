@@ -86,6 +86,8 @@ Our **goals until Friday** are:
 # Meeting-17-10-2025
 
 **Agenda**:
+
+
 We confirmed the Server Logic, focusing on reliability, and established the use of the TCP Protocol for all connections to ensure ordered data transmission.
 
 The structure of the Users Class was defined, requiring a username and password. To handle high traffic, multiclient support is implemented, and user data will be saved in the JSON format for simplicity.
