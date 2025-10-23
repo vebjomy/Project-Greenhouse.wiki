@@ -46,17 +46,13 @@ The project is divided into several modules:
 ---
 
 ## 🧩 Next Steps
-- Add GUI for Control Panel  
+- Add GUI for Control Panel
+  
 * GUI Additions for Control Panel
-
 * Main Screen and Buttons
-
 * Application Login and Server Selection Screen
-
 * Dashboard and Functional Buttons
-
 * Users Panel
-
 * Statistics Panel
 
 - Implement more sensor/actuator types  
