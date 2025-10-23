@@ -12,6 +12,21 @@
 ---
 
 ### 🧭 UML Diagrams
+
+UML (Unified Modeling Language) is a standardized visual language for creating blueprints of software systems. Our team will use the following models:
+
+* Domain Model: Defines the core concepts (like Node, Sensor) and their relationships in the real-world context.
+
+* Use Case Diagram: Defines the functional requirements and system scope from the user's perspective ("Log In," "Add Node").
+
+* Class Diagram: Details the static structure of our code, including classes, attributes, and their associations.
+
+* Sequence Diagram: Models the time-ordered interactions between objects, essential for documenting our network protocol logic.
+
+Source: [https://homepage.cs.uiowa.edu/~tinelli/classes/022/Spring15/Notes/chap9.pdf]
+
+---
+
 #### 🧩Domain Diagram
 
 Represents entities such as Node, Sensor, Actuator, ControlPanel.  
