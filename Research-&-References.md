@@ -9,6 +9,7 @@
 - NTNU Course Booklet for IDATA2304
 - Lecture slides: Application Layer Protocols
 - Wireshark Labs (for protocol analysis)
+- UML Diagrams 
 
 ---
 
