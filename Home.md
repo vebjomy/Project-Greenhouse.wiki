@@ -60,6 +60,11 @@ The system consists of **three main components**:
 | **Control Panel Node** | Displays sensor data and allows users to send control commands to specific nodes. |
 | **Server Node** | Routes communication between multiple sensors and control panels, logs messages, and ensures scalability. |
 
+
+### 💻 Technical Requirements
+
+Hardware Requirements 
+Non-functional Requirements
 ### 🌐 Communication
 All communication occurs over **TCP sockets** using a **custom application-layer protocol** designed by the team.  
 The protocol defines how nodes exchange messages, handle errors, and maintain reliable data flow.
