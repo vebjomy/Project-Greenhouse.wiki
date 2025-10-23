@@ -30,13 +30,8 @@ Source: https://homepage.cs.uiowa.edu/~tinelli/classes/022/Spring15/Notes/chap9.
 #### 🧩Domain Diagram
 
 Represents entities such as Node, Sensor, Actuator, ControlPanel.  
-<img width="471" height="771" alt="image" src="https://github.com/user-attachments/assets/e7369bf5-e3fa-4f63-82a4-b28e87f93ca3" />
-
-
 
 <img width="600" height="900" alt="Domenemodell 2" src="https://github.com/user-attachments/assets/3e30152e-0f48-467d-bd77-0bc3af169b27" />
-
-
 
 
 
