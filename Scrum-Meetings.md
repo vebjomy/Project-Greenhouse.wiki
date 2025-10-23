@@ -86,19 +86,17 @@ Our **goals until Friday** are:
 # Meeting-17-10-2025
 
 **Agenda**:
-- server - server logic
-- Server (TCP protocol)
-- Users (class, username, password, multiclient, database saves in JSON)
-- node logic, unique identification (name or number), remove, add, edit node
-- Sensors and detectors logic (component name)
-- protocol: describe network protocol
-- Merged GUI into main 
+We confirmed the Server Logic, focusing on reliability, and established the use of the TCP Protocol for all connections to ensure ordered data transmission.
 
+The structure of the Users Class was defined, requiring a username and password. To handle high traffic, multiclient support is implemented, and user data will be saved in the JSON format for simplicity.
 
+Regarding devices, we developed the Node Logic: each node will have a unique identification (name or number) and must support add, remove, and edit functions. Similarly, the Sensors and Detectors Logic was outlined, with each component requiring a specific name.
 
+A critical step is the mandate to thoroughly describe the network protocol—the structure of all messages exchanged between the client and the server.
 
+Finally, we successfully merged the GUI into the main code, preparing the system for further testing.
 
-Next meeting 24.10.2025, kl 10.30
+The next meeting is scheduled for 24.10.2025, at 10:30 AM.
 
 
 
