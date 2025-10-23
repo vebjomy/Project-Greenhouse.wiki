@@ -32,6 +32,12 @@ Source: https://homepage.cs.uiowa.edu/~tinelli/classes/022/Spring15/Notes/chap9.
 Represents entities such as Node, Sensor, Actuator, ControlPanel.  
 <img width="471" height="771" alt="image" src="https://github.com/user-attachments/assets/e7369bf5-e3fa-4f63-82a4-b28e87f93ca3" />
 
+
+<img width="500" height="800" alt="Domenemodell" src="https://github.com/user-attachments/assets/f28dc692-0495-451e-b901-8915c9afcd80" />
+
+
+
+
 #### 🎯Use Case Diagram 
 
 The Use Case Diagram defines the functional requirements and the boundaries of the system by showing the interactions between the main Actors (users/external systems) and the primary Use Cases (goals/functions).This diagram shows the main functions of the system from the user's (Farmer or System) point of view. Here we identify two main roles (Actor): Farmer (uses the control panel) and Sensor/Executor node (automatically interacts with the server).
