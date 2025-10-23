@@ -31,6 +31,9 @@ This protocol supports multiple sensor and control nodes at the same time and ca
 ### 📡 Protocol Specification
 Defines message types, payload structure, communication flow, error handling, and reliability mechanisms.
 
+
+###  User Manual
+
 ### 📅 Scrum Meetings
 - [Scrum Overview](https://github.com/vebjomy/Project-Greenhouse/wiki/Scrum-Meetings)
 
