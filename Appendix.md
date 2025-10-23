@@ -23,7 +23,7 @@ UML (Unified Modeling Language) is a standardized visual language for creating b
 
 * Sequence Diagram: Models the time-ordered interactions between objects, essential for documenting our network protocol logic.
 
-Source: [https://homepage.cs.uiowa.edu/~tinelli/classes/022/Spring15/Notes/chap9.pdf]
+Source: https://homepage.cs.uiowa.edu/~tinelli/classes/022/Spring15/Notes/chap9.pdf
 
 ---
 
