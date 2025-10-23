@@ -1,3 +1,20 @@
+# Scrum Meetings
+Scrum meetings (often called the Daily Scrum or stand-up) are short, time-boxed (usually 15-minute) daily events for the development team. Their purpose is to synchronize activities and plan for the next 24 hours.
+
+Each team member briefly answers three questions:
+
+What did I do yesterday to help the team meet the Sprint Goal?
+
+What will I do today to help the team meet the Sprint Goal?
+
+Are there any impediments blocking my work?
+
+Our team chose this style because:
+
+We opted for the Scrum framework and its meetings to promote daily transparency, rapid problem identification, and quick adaptation in a focused, time-efficient manner.
+
+
+
 # Meeting-03-10-2025
 
 **Agenda**:
