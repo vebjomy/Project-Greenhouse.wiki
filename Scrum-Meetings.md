@@ -3,11 +3,11 @@ Scrum meetings (often called the Daily Scrum or stand-up) are short, time-boxed 
 
 Each team member briefly answers three questions:
 
-What did I do yesterday to help the team meet the Sprint Goal?
+* What did I do yesterday to help the team meet the Sprint Goal?
 
-What will I do today to help the team meet the Sprint Goal?
+* What will I do today to help the team meet the Sprint Goal?
 
-Are there any impediments blocking my work?
+* Are there any impediments blocking my work?
 
 Our team chose this style because:
 
