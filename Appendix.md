@@ -31,7 +31,7 @@ The Use Case Diagram defines the functional requirements and the boundaries of t
 - #### 📈 Sequence Diagram  
 This diagram details the time-ordered flow of messages required to fetch and display sensor data. It highlights the socket communication required for data transfer.
 
-<img width="2213" height="1113" alt="image" src="https://github.com/user-attachments/assets/45ab3f89-e6e5-4bae-9386-e8a9b187dc4b" />
+<img width="1300"  alt="image" src="https://github.com/user-attachments/assets/45ab3f89-e6e5-4bae-9386-e8a9b187dc4b" />
 
 
 ---
