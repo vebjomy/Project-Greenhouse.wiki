@@ -88,12 +88,12 @@ The protocol defines how nodes exchange messages, handle errors, and maintain re
 ---
 
 ## 👥 Team Members
-| Name | Role |
-|------|------|
-| Vebjørn Otneim Myklebust | Developer |
-| Dymitri Daniel Thorgeirsson | Developer |
-| Eyob Mengsteab Berhane | Developer |
-| Arkadii Navrotskyi | Scum Master/Developer |
+| Name | Role | Specific Responsibilities| 
+|------|------|--------------------------|
+| Vebjørn Otneim Myklebust | Developer |Backend |
+| Dymitri Daniel Thorgeirsson | Developer |Backend and Documentation|
+| Eyob Mengsteab Berhane | Developer |Documentation|
+| Arkadii Navrotskyi | Scum Master/Developer |Backend and Frontend|
 
 ### 🧩 Collaboration
 
