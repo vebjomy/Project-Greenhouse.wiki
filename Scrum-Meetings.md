@@ -141,6 +141,11 @@ Finally, we successfully merged the GUI into the main code, preparing the system
 The next meeting is scheduled for 24.10.2025, at 10:30 AM.
 
 
+# Meeting-24-10-2025
+
+**Agenda**:
+
+
 
 
 
