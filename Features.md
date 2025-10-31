@@ -57,6 +57,7 @@ This checklist helps the team track development progress and ensure that all pro
 
 - [ ] **User and Server sctructure**
   - [ ] Admin have choice to choose server , farm not need to 
+  - [ ] Simple json database
 ---
 
 ## 🧠 Code Quality & Documentation
