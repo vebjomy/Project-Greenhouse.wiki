@@ -55,6 +55,8 @@ This checklist helps the team track development progress and ensure that all pro
   - [ ] User can send a command to a specific node
   - [ ] Example: “Turn on fan on Node 5”
 
+- [ ] **User and Server sctructure**
+  - [ ] Admin have choice to choose server , farm not need to 
 ---
 
 ## 🧠 Code Quality & Documentation
