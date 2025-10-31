@@ -18,7 +18,7 @@ This checklist helps the team track development progress and ensure that all pro
 - [ ] **Socket Implementation**
   - [ ] Implement protocol over TCP sockets  
   - [ ] Implement protocol over UDP sockets *(if applicable)*  
-  - [ ] Decide transport type (TCP/UDP) and document the reasoning
+  - [x] Decide transport type (TCP/UDP) and document the reasoning
 
 - [ ] **Scalability**
   - [ ] Support multiple sensor nodes  
