@@ -47,7 +47,7 @@ This checklist helps the team track development progress and ensure that all pro
 
 ## 💻 User Interface
 
-- [ ] **Display Node Data**
+- [x] **Display Node Data**
   - [ ] Show a list of all connected nodes
   - [ ] Show live sensor readings and actuator status
 
