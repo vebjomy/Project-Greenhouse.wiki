@@ -145,8 +145,13 @@ The next meeting is scheduled for 24.10.2025, at 10:30 AM.
 
 **Agenda**:
 
+# Meeting-28-10-2025
 
+**Agenda**:
 
+# Meeting-07-11-2025
+
+**Agenda**:
 
 
 **Back to:** [🏠 Home](../wiki/Home)
