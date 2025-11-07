@@ -145,13 +145,58 @@ The next meeting is scheduled for 24.10.2025, at 10:30 AM.
 
 **Agenda**:
 
+- Discussion about User Logic
+
+- Node Logic planning
+
+- GUI components and visualization requirements
+
+During this meeting, we had a detailed discussion about the User Logic, clarifying how the user-related features will be structured within the project. We reviewed how authentication and user interaction should be integrated with the server and GUI.
+
+Next, we focused on Node Logic, defining what information each node should hold and how nodes will interact with users and the system. The team agreed that nodes should dynamically update and reflect their current state in the GUI.
+
+Finally, we discussed the GUI layout and what elements must be visible to users—such as node lists, server connection status, and system logs. The goal is to make the GUI intuitive and functional for testing and control.
+
+The next meeting is scheduled for 28.10.2025, at 10:30 AM.
+
 # Meeting-28-10-2025
 
 **Agenda**:
+- Review of documentation features
+
+- Terminal and command system
+
+- Information logging and data saving
+
+- Node creation and internal logic
+
+In this meeting, we reviewed several key features described in the documentation that must be implemented in the project. A major point of focus was the Terminal and Command System, which will allow sending commands to the server or nodes directly through the GUI.
+
+We also discussed the Information Log, including how the system should collect and store logs of activity, errors, and status updates. Data saving from the server will use a structured format (likely JSON) for easier debugging and review.
+
+The team clarified what a Node represents in the project and how it will be created from the logic side, including initialization, configuration, and data linking. This will help in simulating realistic network behavior.
+
+The next meeting is scheduled for 07.11.2025, at 10:30 AM.
 
 # Meeting-07-11-2025
 
 **Agenda**:
+- User Logic and User Class
 
+- Simulator and scenario planning
+
+- Client API and example server
+
+- Refactoring for full Server Integration
+
+- GUI and verification system
+
+During this session, we discussed the User Logic and how the User Class will be implemented, focusing on login, verification, and role management. We also outlined a Simulator System that will support three scenarios: one default and two alternative cases with modified conditions. Each node will behave differently depending on the selected scenario.
+
+We analyzed the structure of the Client API and created an example server to test new features. Since the server logic is already implemented, the next step will be to refactor the code to ensure full compatibility between the server and client components.
+
+Additionally, we discussed integrating GUI features with the server connection. When the server connects successfully, the GUI should display an online verification status, confirming synchronization between components.
+
+The next meeting is scheduled for 14.11.2025, at 10:30 AM.
 
 **Back to:** [🏠 Home](../wiki/Home)
