@@ -53,18 +53,6 @@ This diagram details the time-ordered flow of messages required to fetch and dis
 
 <img width="1300"  alt="image" src="https://github.com/user-attachments/assets/45ab3f89-e6e5-4bae-9386-e8a9b187dc4b" />
 
-
----
-
-### 🧑‍💻 Team Roles
-| Member | Main Responsibility |
-|---------|---------------------|
-| Name 1 | Node simulation |
-| Name 2 | Control panel |
-| Name 3 | Server & protocol |
-| Name 4 | Testing, Documentation |
-
-
 ---
 
 **Back to:** [🏠 Home](../wiki/Home)
