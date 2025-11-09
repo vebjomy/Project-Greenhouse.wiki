@@ -168,9 +168,9 @@ Would you like me to prepare a template for your next report, **Meeting-07-11-20
 
 ## 📅 Sprint 2 Planning Report
 
-**Date of Meeting:** 17.10.2025
-**Sprint Period (Requirement 1):** 18.10.2025 – 24.10.2025
-**Sprint Goal (Requirement 1):** Implement the core **TCP Server logic**, finalize the **Users Class structure**, and define the **network protocol message structure**.
+- **Date of Meeting:** 17.10.2025
+- **Sprint Period :** 18.10.2025 – 24.10.2025
+- **Sprint Goal :** Implement the core **TCP Server logic**, finalize the **Users Class structure**, and define the **network protocol message structure**.
 
 ---
 
@@ -213,9 +213,9 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 
 ## 📅 Sprint 2 Review and Sprint 3 Planning Report
 
-**Date of Meeting:** 24.10.2025
-**Sprint Period (Requirement 1):** 18.10.2025 – 24.10.2025 (Review) / 25.10.2025 – 28.10.2025 (Planning)
-**Sprint Goal (Requirement 1):** Finalize **User Logic**, implement **Node Logic** structure, and integrate basic **GUI visualization** features.
+- **Date of Meeting:** 24.10.2025
+- **Sprint Period :** 18.10.2025 – 24.10.2025 (Review) / 25.10.2025 – 28.10.2025 (Planning)
+- **Sprint Goal :** Finalize **User Logic**, implement **Node Logic** structure, and integrate basic **GUI visualization** features.
 
 ---
 
@@ -259,9 +259,9 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 ---
 ## 📅 Sprint 3 Checkpoint Report
 
-**Date of Meeting:** 28.10.2025
-**Sprint Period (Requirement 1):** 25.10.2025 – 07.11.2025 (Mid-sprint check)
-**Sprint Goal (Requirement 1):** Mid-Sprint Focus: Define the implementation structure for **Terminal/Command System** and **Information Logging**.
+- **Date of Meeting:** 28.10.2025
+- **Sprint Period:** 25.10.2025 – 07.11.2025 (Mid-sprint check)
+- **Sprint Goal:** Mid-Sprint Focus: Define the implementation structure for **Terminal/Command System** and **Information Logging**.
 
 ---
 
@@ -304,9 +304,9 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 
 ## 📅 Sprint 3 Review and Sprint 4 Planning Report
 
-**Date of Meeting:** 07.11.2025
-**Sprint Period (Requirement 1):** 25.10.2025 – 07.11.2025 (Review) / 08.11.2025 – 11.11.2025 (Planning)
-**Sprint Goal (Requirement 1):** Achieve **full server-client compatibility** via refactoring and implement **scenario-based simulation logic** (login, roles, verification).
+- **Date of Meeting:** 07.11.2025
+- **Sprint Period :** 25.10.2025 – 07.11.2025 (Review) / 08.11.2025 – 11.11.2025 (Planning)
+- **Sprint Goal :** Achieve **full server-client compatibility** via refactoring and implement **scenario-based simulation logic** (login, roles, verification).
 
 ---
 
