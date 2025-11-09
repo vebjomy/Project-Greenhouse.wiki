@@ -34,10 +34,10 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 
 ### 1. Team Focus and Responsibilities
 
-* **Vebjørn (Protocol/Client):**Confirmed lead on Server Architecture and core network implementation.
-* **Dymitri (Server/Architecture):**Confirmed lead on Protocol Definition and Client-side communication logic
-* **Eyob (GUI/Client):** Confirmed lead on Process Management, Issue Tracking, and Wiki documentation compliance.
-* **Arkadii (Scrum Master/Docs):** Confirmed lead on GUI Development and user interaction.
+* Vebjørn (Protocol/Client):**Confirmed lead on Server Architecture and core network implementation.
+* Dymitri (Server/Architecture):**Confirmed lead on Protocol Definition and Client-side communication logic
+* Eyob (GUI/Client):** Confirmed lead on Process Management, Issue Tracking, and Wiki documentation compliance.
+* Arkadii (Scrum Master/Docs):** Confirmed lead on GUI Development and user interaction.
 
 ---
 
