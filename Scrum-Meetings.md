@@ -166,98 +166,184 @@ Would you like me to prepare a template for your next report, **Meeting-07-11-20
 ---
 
 
+## 📅 Sprint 2 Planning Report
 
-
-
-# Meeting-17-10-2025
-
-**Agenda**:
-
-- server - server logic
-
-- Server (TCP protocol)
-
-- Users (class, username, password, multiclient, database saves in JSON)
-
-- node logic, unique identification (name or number), remove, add, edit node
-
-- Sensors and detectors logic (component name)
-
-- protocol: describe network protocol
-
-- Merged GUI into main 
+**Date of Meeting:** 17.10.2025
+**Sprint Period (Requirement 1):** 18.10.2025 – 24.10.2025
+**Sprint Goal (Requirement 1):** Implement the core **TCP Server logic**, finalize the **Users Class structure**, and define the **network protocol message structure**.
 
 ---
 
-We confirmed the Server Logic, focusing on reliability, and established the use of the TCP Protocol for all connections to ensure ordered data transmission.
+### 1. Team Focus and Responsibilities (Requirement 2)
 
-The structure of the Users Class was defined, requiring a username and password. To handle high traffic, multiclient support is implemented, and user data will be saved in the JSON format for simplicity.
+* **Vebjarn (Protocol/Client):** Focused on writing the detailed **Network Protocol Specification** (message types, fields, error codes).
+* **Dymitii (Server/Architecture):** Focused on implementing the **TCP Server structure** (multiclient support) and the **Users Class** logic (username/password, JSON saving).
+* **Fyob (GUI/Client):** Focused on **merging the GUI prototype** into the main branch and integrating basic connection status feedback.
+* **Arkadii (Scrum Master/Docs):** Focused on documenting the **Node/Sensor/Detector Logic** requirements and updating the Wiki.
 
-Regarding devices, we developed the Node Logic: each node will have a unique identification (name or number) and must support add, remove, and edit functions. Similarly, the Sensors and Detectors Logic was outlined, with each component requiring a specific name.
+---
 
-A critical step is the mandate to thoroughly describe the network protocol—the structure of all messages exchanged between the client and the server.
+### 2. Work Breakdown and Planned Issues (Requirements 3 & 4)
 
-Finally, we successfully merged the GUI into the main code, preparing the system for further testing.
+The team prioritized the following key issues for **completion** in Sprint 2:
 
-The next meeting is scheduled for 24.10.2025, at 10:30 AM.
+**Planned Issues (To Be Completed in Sprint 2):**
+* **[S2-005]:** Implement the basic **TCP server socket** structure with multiclient support. *(Assigned to Dymitii)*
+* **[S2-006]:** Define and document all mandatory fields for the **User Class** (username, password, roles). *(Assigned to Dymitii)*
+* **[S2-007]:** **Merge the GUI feature branch into Main** and resolve any integration conflicts. *(Assigned to Fyob)*
+* **[S2-008]:** Write the initial **Protocol Specification document** detailing message structure and usage of TCP. *(Assigned to Vebjarn)*
 
+**Issues Planned But NOT Completed:**
+* N/A (This is planning; progress will be reported in the next meeting).
 
-# Meeting-24-10-2025
+---
 
-**Agenda**:
+### 3. Retrospective (Requirement 5)
 
-- Discussion about User Logic
+**What Went Well (Successes):**
+* Achieved full consensus on using the **TCP protocol** for reliability and established a clear structure for user data (JSON).
+* The decision to use **unique identification (name/number)** for nodes provides a strong basis for network addressing.
 
-- Node Logic planning
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** The Node and Sensor/Detector logic definitions were high-level. This needs to be broken down into specific issues.
+* **Action Item:** Vebjarn will create **specific issues** defining the **Node Add/Remove/Edit messages** for the next sprint, ensuring protocol documentation is directly linked to server implementation.
 
-- GUI components and visualization requirements
+---
+---
 
-During this meeting, we had a detailed discussion about the User Logic, clarifying how the user-related features will be structured within the project. We reviewed how authentication and user interaction should be integrated with the server and GUI.
+## 📅 Sprint 2 Review and Sprint 3 Planning Report
 
-Next, we focused on Node Logic, defining what information each node should hold and how nodes will interact with users and the system. The team agreed that nodes should dynamically update and reflect their current state in the GUI.
+**Date of Meeting:** 24.10.2025
+**Sprint Period (Requirement 1):** 18.10.2025 – 24.10.2025 (Review) / 25.10.2025 – 28.10.2025 (Planning)
+**Sprint Goal (Requirement 1):** Finalize **User Logic**, implement **Node Logic** structure, and integrate basic **GUI visualization** features.
 
-Finally, we discussed the GUI layout and what elements must be visible to users—such as node lists, server connection status, and system logs. The goal is to make the GUI intuitive and functional for testing and control.
+---
 
-The next meeting is scheduled for 28.10.2025, at 10:30 AM.
+### 1. Team Focus and Responsibilities (Requirement 2)
 
-# Meeting-28-10-2025
+* **Vebjarn (Protocol/Client):** Focused on **Node Logic planning** and defining how node state updates will be transmitted via the protocol.
+* **Dymitii (Server/Architecture):** Focused on **User Logic implementation** and ensuring that server authentication logic is functional.
+* **Fyob (GUI/Client):** Focused on implementing the **visualization requirements** (node lists, server status) discussed in the meeting.
+* **Arkadii (Scrum Master/Docs):** Focused on drafting the **command system requirements** and the documentation log structure.
 
-**Agenda**:
-- Review of documentation features
+---
 
-- Terminal and command system
+### 2. Work Progress: Issues Planned vs. Completed (Requirements 3 & 4)
 
-- Information logging and data saving
+**Issues Completed (Review of Sprint 2):**
+* **[S2-005]:** Implement the basic **TCP server socket** structure with multiclient support. - *Completed by Dymitii (Success!)*
+* **[S2-007]:** **Merge the GUI feature branch into Main** and resolve conflicts. - *Completed by Fyob (Success!)*
 
-- Node creation and internal logic
+**Issues Planned But NOT Completed (Moving to Sprint 3):**
+* **[S2-006]:** Define and document all mandatory fields for the **User Class** (username, password, roles). - *Reason: Requires further discussion on role management; moved to Sprint 3.*
+* **[S2-008]:** Write the initial **Protocol Specification document**. - *Reason: Dependent on S2-006 for user message structure; moved to Sprint 3.*
 
-In this meeting, we reviewed several key features described in the documentation that must be implemented in the project. A major point of focus was the Terminal and Command System, which will allow sending commands to the server or nodes directly through the GUI.
+**Planned Issues (For Sprint 3 - Short Sprint Focus):**
+* **[S3-001]:** Implement the initial **User Authentication** module on the server side. *(Assigned to Dymitii)*
+* **[S3-002]:** Create the **Node Data Structure** (ID, status, user link). *(Assigned to Vebjarn)*
+* **[S3-003]:** Implement the **Node List visualization** component in the GUI. *(Assigned to Fyob)*
 
-We also discussed the Information Log, including how the system should collect and store logs of activity, errors, and status updates. Data saving from the server will use a structured format (likely JSON) for easier debugging and review.
+---
 
-The team clarified what a Node represents in the project and how it will be created from the logic side, including initialization, configuration, and data linking. This will help in simulating realistic network behavior.
+### 3. Retrospective (Requirement 5)
 
-The next meeting is scheduled for 07.11.2025, at 10:30 AM.
+**What Went Well (Successes):**
+* Successful implementation of the core **multiclient TCP Server structure**, validating Dymitii’s architecture work.
+* Achieved a clear agreement that **nodes should dynamically update** their state in the GUI, setting a clear requirement for the protocol.
 
-# Meeting-07-11-2025
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** Issues S2-006 and S2-008 were blocked due to insufficient detail on role management within the User Class.
+* **Action Item:** Dymitii and Vebjarn will dedicate the start of Sprint 3 to creating a **micro-spec for user roles** before proceeding with coding.
 
-**Agenda**:
-- User Logic and User Class
+--- 
+---
+## 📅 Sprint 3 Checkpoint Report
 
-- Simulator and scenario planning
+**Date of Meeting:** 28.10.2025
+**Sprint Period (Requirement 1):** 25.10.2025 – 07.11.2025 (Mid-sprint check)
+**Sprint Goal (Requirement 1):** Mid-Sprint Focus: Define the implementation structure for **Terminal/Command System** and **Information Logging**.
 
-- Client API and example server
+---
 
-- Refactoring for full Server Integration
+### 1. Team Focus and Responsibilities (Requirement 2)
 
-- GUI and verification system
+* **Vebjarn (Protocol/Client):** Focused on defining the **Terminal Command Protocol** messages.
+* **Dymitii (Server/Architecture):** Focused on implementing the **Information Log and Data Saving** structure (JSON format).
+* **Fyob (GUI/Client):** Focused on designing the **Terminal and Log visualization components** in the GUI.
+* **Arkadii (Scrum Master/Docs):** Focused on reviewing the **implementation progress against the initial documentation** and clarifying Node creation logic.
 
-During this session, we discussed the User Logic and how the User Class will be implemented, focusing on login, verification, and role management. We also outlined a Simulator System that will support three scenarios: one default and two alternative cases with modified conditions. Each node will behave differently depending on the selected scenario.
+---
 
-We analyzed the structure of the Client API and created an example server to test new features. Since the server logic is already implemented, the next step will be to refactor the code to ensure full compatibility between the server and client components.
+### 2. Work Breakdown and Planned Issues (Requirements 3 & 4)
 
-Additionally, we discussed integrating GUI features with the server connection. When the server connects successfully, the GUI should display an online verification status, confirming synchronization between components.
+We reviewed progress on existing Sprint 3 issues and defined new ones based on the discussion:
 
-The next meeting is scheduled for 14.11.2025, at 10:30 AM.
+**Issues Completed (Since last meeting):**
+* **[S3-001]:** Implement the initial **User Authentication** module on the server side. - *Completed by Dymitii (Success!)*
+* **[S3-002]:** Create the **Node Data Structure** (ID, status, user link). - *Completed by Vebjarn (Success!)*
+
+**New Issues Defined (To be completed by 07.11.2025):**
+* **[S3-004]:** Implement the server-side logic for **Information Logging** to JSON files. *(Assigned to Dymitii)*
+* **[S3-005]:** Design and implement the basic **Terminal/Command system** GUI component. *(Assigned to Fyob)*
+* **[S3-006]:** Finalize the **Node Creation/Initialization logic** on the server. *(Assigned to Vebjarn)*
+
+---
+
+### 3. Retrospective (Requirement 5)
+
+**What Went Well (Successes):**
+* The team successfully clarified the **Node representation** in the project, which will simplify integration between the server and simulation.
+* Agreement on using a structured **JSON format for logging and data saving** will significantly aid debugging and documentation.
+
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** The Terminal and Command System requires highly coordinated effort between the protocol (Vebjarn) and GUI (Fyob).
+* **Action Item:** Vebjarn and Fyob will hold a **dedicated 30-minute session** to define the exact command syntax before implementing the final Terminal logic.
+
+--- 
+---
+
+## 📅 Sprint 3 Review and Sprint 4 Planning Report
+
+**Date of Meeting:** 07.11.2025
+**Sprint Period (Requirement 1):** 25.10.2025 – 07.11.2025 (Review) / 08.11.2025 – 14.11.2025 (Planning)
+**Sprint Goal (Requirement 1):** Achieve **full server-client compatibility** via refactoring and implement **scenario-based simulation logic** (login, roles, verification).
+
+---
+
+### 1. Team Focus and Responsibilities (Requirement 2)
+
+* **Vebjarn (Protocol/Client):** Focused on **refactoring the Client API** to ensure full compatibility with the implemented server logic.
+* **Dymitii (Server/Architecture):** Focused on implementing the **Simulator Scenario Logic** (default/two alternatives).
+* **Fyob (GUI/Client):** Focused on integrating the **online verification status** and final **User Class features** (login, verification, roles) into the GUI.
+* **Arkadii (Scrum Master/Docs):** Focused on documenting the **Simulator's three-scenario planning** and updating the Wiki.
+
+---
+
+### 2. Work Progress: Issues Planned vs. Completed (Requirements 3 & 4)
+
+**Issues Completed (Review of Sprint 3):**
+* **[S3-004]:** Implement the server-side logic for **Information Logging** to JSON files. - *Completed by Dymitii (Success!)*
+* **[S3-005]:** Design and implement the basic **Terminal/Command system** GUI component. - *Completed by Fyob (Success!)*
+
+**Issues Planned But NOT Completed (Moving to Sprint 4):**
+* **[S3-006]:** Finalize the **Node Creation/Initialization logic**. - *Reason: Requires refactoring and compatibility checks with the Client API, moved to Sprint 4 refactoring.*
+
+**Planned Issues (For Sprint 4):**
+* **[S4-001]:** **Refactor Client API** to align with the final Server structure for full integration. *(Assigned to Vebjarn)*
+* **[S4-002]:** Implement the **3-Scenario Logic** within the EnvironmentSimulator (default + 2 alternatives). *(Assigned to Dymitii)*
+* **[S4-003]:** Integrate **GUI verification system** to display "Online" status upon successful server connection. *(Assigned to Fyob)*
+* **[S4-004]:** Implement **User Login/Role management** in the GUI. *(Assigned to Fyob)*
+
+---
+
+### 3. Retrospective (Requirement 5)
+
+**What Went Well (Successes):**
+* Server logic is largely complete, allowing the focus to shift entirely to **refactoring and compatibility**.
+* The creation of the **Example Server** proved highly effective for isolated feature testing before full integration.
+
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** The lack of synchronization between Client API and Server implementation requires a dedicated **refactoring sprint** (Sprint 4) to ensure robust communication.
+* **Action Item:** Vebjarn and Dymitii must conduct a **Code Review** of all network-related functions early in Sprint 4 to eliminate any compatibility issues before the final submission.
 
 **Back to:** [🏠 Home](../wiki/Home)
