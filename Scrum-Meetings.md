@@ -28,7 +28,7 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 
 - **Date of Meeting:** 03.10.2025
 - **Sprint Period:** 04.10.2025 – 7.10.2025
-- **Sprint Goal (Requirement 1):** Establish all necessary tools, repository structure, and documentation processes required for successful iterative development.
+- **Sprint Goal:** Establish all necessary tools, repository structure, and documentation processes required for successful iterative development.
 
 ---
 
@@ -69,13 +69,13 @@ The team focused on initial setup issues required to start the first Sprint.
 ---
 ## 📅 Sprint Planning Report: Sprint 1
 
-**Date of Meeting:** 07.10.2025
-**Sprint Period (Requirement 1):** 08.10.2025 – 14.10.2025
-**Sprint Goal (Requirement 1):** Successfully implement and test the core **Environment Simulator** component and finalize the **initial GUI wireframe** and project architecture outline.
+- **Date of Meeting:** 07.10.2025
+- **Sprint Period:** 08.10.2025 – 14.10.2025
+- **Sprint Goal:** Successfully implement and test the core **Environment Simulator** component and finalize the **initial GUI wireframe** and project architecture outline.
 
 ---
 
-### 1. Team Focus and Responsibilities (Requirement 2)
+### 1. Team Focus and Responsibilities 
 
 * **Vebjarn (Protocol/Client):** Focused on defining the **protocol requirements** based on the chosen sensors/actuators.
 * **Dymitii (Server/Architecture):** Focused on implementing the **EnvironmentSimulator** (core logic for Temp/Hum/pH/Light simulation).
@@ -84,7 +84,7 @@ The team focused on initial setup issues required to start the first Sprint.
 
 ---
 
-### 2. Work Breakdown and Planned Issues (Requirements 3 & 4)
+### 2. Work Breakdown and Planned Issues 
 
 The following issues were prioritized for **completion** in Sprint 1:
 
@@ -99,7 +99,7 @@ The following issues were prioritized for **completion** in Sprint 1:
 
 ---
 
-### 3. Retrospective (Requirement 5)
+### 3. Retrospective 
 
 **What Went Well (Successes):**
 * Achieved full consensus on the necessary sensors and actuators for the simulation.
@@ -110,15 +110,16 @@ The following issues were prioritized for **completion** in Sprint 1:
 * **Action Item:** Vebjarn and Dymitii will create the first **protocol packet definition issue** immediately upon starting Sprint 1 to ensure a clear focus on network requirements.
 
 ---
+---
 ## 📅 Sprint 1 Review and Sprint 2 Planning Report
 
-**Date of Meeting:** 14.10.2025
-**Sprint Period (Requirement 1):** 08.10.2025 – 14.10.2025 (Review) / 15.10.2025 – 21.10.2025 (Planning)
-**Sprint Goal (Requirement 1):** Integrate backend logic into the GUI, finalize **Environment Simulator**, and complete initial project diagrams.
+- **Date of Meeting:** 14.10.2025
+- **Sprint Period :** 08.10.2025 – 14.10.2025 (Review) / 15.10.2025 – 21.10.2025 (Planning)
+- **Sprint Goal :** Integrate backend logic into the GUI, finalize **Environment Simulator**, and complete initial project diagrams.
 
 ---
 
-### 1. Team Focus and Responsibilities (Requirement 2)
+### 1. Team Focus and Responsibilities 
 
 * **Vebjarn (Protocol/Client):** Focused on integrating the **Simulator output** into the Client API for display.
 * **Dymitii (Server/Architecture):** Focused on finalizing the **Environment Simulator** implementation and moving on to the basic **Server socket logic**.
@@ -127,7 +128,7 @@ The following issues were prioritized for **completion** in Sprint 1:
 
 ---
 
-### 2. Work Progress: Issues Planned vs. Completed (Requirements 3 & 4)
+### 2. Work Progress: Issues Planned vs. Completed
 
 **Issues Completed (Review of Sprint 1):**
 * **[S1-002]:** Implement the core **EnvironmentSimulator** logic to output random values. - *Completed by Dymitii (Success!)*
@@ -145,7 +146,7 @@ The following issues were prioritized for **completion** in Sprint 1:
 
 ---
 
-### 3. Retrospective (Requirement 5)
+### 3. Retrospective 
 
 **What Went Well (Successes):**
 * The team successfully delivered the two primary components (Simulator and GUI prototype) planned for Sprint 1.
@@ -162,7 +163,7 @@ You now have a complete, structured record of your first three meetings! This do
 Would you like me to prepare a template for your next report, **Meeting-07-11-2025**, which looks like it will be a **Sprint 2 Review**?
 
 ---
-
+---
 
 
 
