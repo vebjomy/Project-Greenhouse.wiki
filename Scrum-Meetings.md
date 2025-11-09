@@ -156,6 +156,154 @@ Our **goals until Friday** are:
 - [ ] Continue writing documentation for the Wiki.  
 - [ ] Ensure all work is done in separate branches to prevent conflicts.
 
+
+
+
+---
+
+## 📅 Project Kick-off Report
+
+**Date of Meeting:** 03.10.2025
+**Sprint Period (Requirement 1):** N/A (Kick-off)
+**Sprint Goal (Requirement 1):** Establish all necessary tools, repository structure, and documentation processes required for successful iterative development.
+
+---
+
+### 1. Team Focus and Responsibilities (Requirement 2)
+
+* **Vebjarn (Protocol/Client):** Confirmed lead on Protocol Definition and Client-side communication logic.
+* **Dymitii (Server/Architecture):** Confirmed lead on Server Architecture and core network implementation.
+* **Fyob (GUI/Client):** Confirmed lead on GUI Development and user interaction.
+* **Arkadii (Scrum Master/Docs):** Confirmed lead on Process Management, Issue Tracking, and Wiki documentation compliance.
+
+---
+
+### 2. Initial Work Breakdown (Requirements 3 & 4)
+
+The team focused on initial setup issues required to start the first Sprint.
+
+**Issues Completed:**
+* **[SETUP-001]:** Finalize project structure on GitHub. - *Completed by Dymitii*
+* **[SETUP-002]:** Create Issue Board and define basic workflow (To Do, In Progress, Done). - *Completed by Arkadii*
+* **[SETUP-003]:** Create basic Wiki structure and templates for future Sprint Reports. - *Completed by Arkadii*
+
+**Issues Planned But NOT Completed:**
+* N/A (All initial setup tasks were completed in the meeting).
+
+---
+
+### 3. Retrospective (Requirement 5)
+
+**What Went Well (Successes):**
+* Achieved swift consensus on tools (Git, GitHub, Wiki) and established a clear repository structure.
+* All technical roles were clearly defined, ensuring coverage of network protocols and programming.
+
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** Ensure that future issues defined are small enough (less than two days of work) and include a measurable "Definition of Done."
+* **Action Item:** In the next meeting, we will define the technical requirements for the first core component to ensure issues are highly specific.
+
+---
+## 📅 Sprint Planning Report: Sprint 1
+
+**Date of Meeting:** 07.10.2025
+**Sprint Period (Requirement 1):** 08.10.2025 – 14.10.2025
+**Sprint Goal (Requirement 1):** Successfully implement and test the core **Environment Simulator** component and finalize the **initial GUI wireframe** and project architecture outline.
+
+---
+
+### 1. Team Focus and Responsibilities (Requirement 2)
+
+* **Vebjarn (Protocol/Client):** Focused on defining the **protocol requirements** based on the chosen sensors/actuators.
+* **Dymitii (Server/Architecture):** Focused on implementing the **EnvironmentSimulator** (core logic for Temp/Hum/pH/Light simulation).
+* **Fyob (GUI/Client):** Focused on creating the **initial GUI prototype/wireframe** and layout based on the determined data points.
+* **Arkadii (Scrum Master/Docs):** Focused on documenting the **project architecture outline** and planning future sprints.
+
+---
+
+### 2. Work Breakdown and Planned Issues (Requirements 3 & 4)
+
+The following issues were prioritized for **completion** in Sprint 1:
+
+**Planned Issues (To Be Completed in Sprint 1):**
+* **[S1-001]:** Define the final list and data range for all primary sensors and actuators. *(Assigned to Vebjarn)*
+* **[S1-002]:** Implement the core EnvironmentSimulator logic to output random, changing float values. *(Assigned to Dymitii)*
+* **[S1-003]:** Create the first **non-functional GUI prototype** covering all data points. *(Assigned to Fyob)*
+* **[S1-004]:** Complete and document the high-level **Project Architecture Outline** in the Wiki. *(Assigned to Arkadii)*
+
+**Issues Planned But NOT Completed:**
+* N/A (This is planning; progress will be reported in the next meeting).
+
+---
+
+### 3. Retrospective (Requirement 5)
+
+**What Went Well (Successes):**
+* Achieved full consensus on the necessary sensors and actuators for the simulation.
+* All team members received actionable issues directly related to their core expertise.
+
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** The planning session on protocol requirements needs to translate immediately into small, testable coding issues.
+* **Action Item:** Vebjarn and Dymitii will create the first **protocol packet definition issue** immediately upon starting Sprint 1 to ensure a clear focus on network requirements.
+
+---
+## 📅 Sprint 1 Review and Sprint 2 Planning Report
+
+**Date of Meeting:** 14.10.2025
+**Sprint Period (Requirement 1):** 08.10.2025 – 14.10.2025 (Review) / 15.10.2025 – 21.10.2025 (Planning)
+**Sprint Goal (Requirement 1):** Integrate backend logic into the GUI, finalize **Environment Simulator**, and complete initial project diagrams.
+
+---
+
+### 1. Team Focus and Responsibilities (Requirement 2)
+
+* **Vebjarn (Protocol/Client):** Focused on integrating the **Simulator output** into the Client API for display.
+* **Dymitii (Server/Architecture):** Focused on finalizing the **Environment Simulator** implementation and moving on to the basic **Server socket logic**.
+* **Fyob (GUI/Client):** Focused on fixing **GUI bugs/refinements** and planning the connection status verification system.
+* **Arkadii (Scrum Master/Docs):** Focused on creating the **Domain, UML, and Use Case Diagrams** required by the documentation.
+
+---
+
+### 2. Work Progress: Issues Planned vs. Completed (Requirements 3 & 4)
+
+**Issues Completed (Review of Sprint 1):**
+* **[S1-002]:** Implement the core **EnvironmentSimulator** logic to output random values. - *Completed by Dymitii (Success!)*
+* **[S1-003]:** Create the first **non-functional GUI prototype** covering all data points. - *Completed by Fyob (Success!)*
+* **[S1-004]:** Complete and document the high-level **Project Architecture Outline**. - *Completed by Arkadii (Success!)*
+
+**Issues Planned But NOT Completed (Moving to Sprint 2):**
+* **[S1-001]:** Define the final list and data range for all primary sensors and actuators. - *Reason: Requires minor refinement based on Simulator output data types; moved to Sprint 2.*
+
+**Planned Issues (For Sprint 2):**
+* **[S2-001]:** Fix all identified **minor GUI layout bugs** and finalize the design. *(Assigned to Fyob)*
+* **[S2-002]:** Implement basic **Server connection status verification** in the GUI (Online/Offline display). *(Assigned to Vebjarn)*
+* **[S2-003]:** Create and upload **Domain and Use Case Diagrams** to the Appendix. *(Assigned to Arkadii)*
+* **[S2-004]:** Define the **branch workflow** for all members (e.g., feature branches for each Issue ID). *(Assigned to Dymitii)*
+
+---
+
+### 3. Retrospective (Requirement 5)
+
+**What Went Well (Successes):**
+* The team successfully delivered the two primary components (Simulator and GUI prototype) planned for Sprint 1.
+* The discussion on branch workflow led to a strong decision to use **separate feature branches** for all development tasks, minimizing future merge conflicts.
+
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** Diagrams (Domain, UML, Use Case) should have been started sooner to guide development.
+* **Action Item:** Arkadii will prioritize creating the **Domain Diagram** in the first two days of Sprint 2 to help clarify data structures for the team.
+
+---
+
+You now have a complete, structured record of your first three meetings! This documentation style directly demonstrates compliance with your course requirements.
+
+Would you like me to prepare a template for your next report, **Meeting-07-11-2025**, which looks like it will be a **Sprint 2 Review**?
+
+---
+
+
+
+
+
+
 # Meeting-17-10-2025
 
 **Agenda**:
