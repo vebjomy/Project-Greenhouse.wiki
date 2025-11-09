@@ -33,14 +33,12 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 
 ### 1. Team Focus and Responsibilities
 
-### 1. Team Focus and Responsibilities (Requirement 2)
-
 The following core technical areas were assigned to ensure every member demonstrates expertise in network protocols and programming:
 
-* **Vebjørn (Server/Client/Architecture):** Confirmed lead on **Server Architecture** and core **Network Implementation** (Responsible for server robustness and client integration testing).
-* **Dymitri (Server/Protocol/Architecture/Docs):** Confirmed lead on **Protocol Definition** (Packet structure, serialization) and **Client-side communication logic** (Ensuring correct data flow).
-* **Eyob (Client/Docs):** Confirmed lead on **Client Implementation** and **System Integration** (Ensuring the GUI correctly interacts with the client API). *Secondary role: Report Compilation and Video Support.*
-* **Arkadii (Scrum Master/GUI/Client/Architecture):** Confirmed lead on **GUI Development** and **User Interaction** (Focus: UI/UX development) and managing the **Scrum Process** (Issue Tracking, Wiki compliance).
+* **Vebjørn (Server/Client/Architecture):** Lead on **Server Implementation**, **Environment Simulator** logic, and **project structure**.
+* **Dymitri (Server/Protocol/Architecture/Docs):** Lead on **Protocol Definition**, **Network Architecture**, and **Client-Server Communication** implementation.
+* **Eyob (Client/Docs):** Lead on **User Class Logic** (authentication, roles) and **Client Integration** (ensuring data flows correctly to the UI).
+* **Arkadii (Scrum Master/GUI/Client/Architecture):** Lead on **GUI Development** (UI/UX), **Client Logic**, and **Scrum Process** management.
 
 ---
 
