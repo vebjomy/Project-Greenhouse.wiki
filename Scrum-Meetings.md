@@ -157,12 +157,6 @@ The following issues were prioritized for **completion** in Sprint 1:
 * **Action Item:** Arkadii will prioritize creating the **Domain Diagram** in the first two days of Sprint 2 to help clarify data structures for the team.
 
 ---
-
-You now have a complete, structured record of your first three meetings! This documentation style directly demonstrates compliance with your course requirements.
-
-Would you like me to prepare a template for your next report, **Meeting-07-11-2025**, which looks like it will be a **Sprint 2 Review**?
-
----
 ---
 
 
@@ -174,7 +168,7 @@ Would you like me to prepare a template for your next report, **Meeting-07-11-20
 
 ---
 
-### 1. Team Focus and Responsibilities (Requirement 2)
+### 1. Team Focus and Responsibilities 
 
 * **Vebjarn (Protocol/Client):** Focused on writing the detailed **Network Protocol Specification** (message types, fields, error codes).
 * **Dymitii (Server/Architecture):** Focused on implementing the **TCP Server structure** (multiclient support) and the **Users Class** logic (username/password, JSON saving).
@@ -183,7 +177,7 @@ Would you like me to prepare a template for your next report, **Meeting-07-11-20
 
 ---
 
-### 2. Work Breakdown and Planned Issues (Requirements 3 & 4)
+### 2. Work Breakdown and Planned Issues
 
 The team prioritized the following key issues for **completion** in Sprint 2:
 
@@ -198,7 +192,7 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 
 ---
 
-### 3. Retrospective (Requirement 5)
+### 3. Retrospective
 
 **What Went Well (Successes):**
 * Achieved full consensus on using the **TCP protocol** for reliability and established a clear structure for user data (JSON).
@@ -219,7 +213,7 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 
 ---
 
-### 1. Team Focus and Responsibilities (Requirement 2)
+### 1. Team Focus and Responsibilities 
 
 * **Vebjarn (Protocol/Client):** Focused on **Node Logic planning** and defining how node state updates will be transmitted via the protocol.
 * **Dymitii (Server/Architecture):** Focused on **User Logic implementation** and ensuring that server authentication logic is functional.
@@ -228,7 +222,7 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 
 ---
 
-### 2. Work Progress: Issues Planned vs. Completed (Requirements 3 & 4)
+### 2. Work Progress: Issues Planned vs. Completed 
 
 **Issues Completed (Review of Sprint 2):**
 * **[S2-005]:** Implement the basic **TCP server socket** structure with multiclient support. - *Completed by Dymitii (Success!)*
@@ -245,7 +239,7 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 
 ---
 
-### 3. Retrospective (Requirement 5)
+### 3. Retrospective 
 
 **What Went Well (Successes):**
 * Successful implementation of the core **multiclient TCP Server structure**, validating Dymitii’s architecture work.
@@ -265,7 +259,7 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 
 ---
 
-### 1. Team Focus and Responsibilities (Requirement 2)
+### 1. Team Focus and Responsibilities 
 
 * **Vebjarn (Protocol/Client):** Focused on defining the **Terminal Command Protocol** messages.
 * **Dymitii (Server/Architecture):** Focused on implementing the **Information Log and Data Saving** structure (JSON format).
@@ -274,7 +268,7 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 
 ---
 
-### 2. Work Breakdown and Planned Issues (Requirements 3 & 4)
+### 2. Work Breakdown and Planned Issues 
 
 We reviewed progress on existing Sprint 3 issues and defined new ones based on the discussion:
 
@@ -289,7 +283,7 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 
 ---
 
-### 3. Retrospective (Requirement 5)
+### 3. Retrospective 
 
 **What Went Well (Successes):**
 * The team successfully clarified the **Node representation** in the project, which will simplify integration between the server and simulation.
@@ -310,7 +304,7 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 
 ---
 
-### 1. Team Focus and Responsibilities (Requirement 2)
+### 1. Team Focus and Responsibilities
 
 * **Vebjarn (Protocol/Client):** Focused on **refactoring the Client API** to ensure full compatibility with the implemented server logic.
 * **Dymitii (Server/Architecture):** Focused on implementing the **Simulator Scenario Logic** (default/two alternatives).
@@ -319,7 +313,7 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 
 ---
 
-### 2. Work Progress: Issues Planned vs. Completed (Requirements 3 & 4)
+### 2. Work Progress: Issues Planned vs. Completed 
 
 **Issues Completed (Review of Sprint 3):**
 * **[S3-004]:** Implement the server-side logic for **Information Logging** to JSON files. - *Completed by Dymitii (Success!)*
@@ -336,8 +330,7 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 
 ---
 
-### 3. Retrospective (Requirement 5)
-
+### 3. Retrospective 
 **What Went Well (Successes):**
 * Server logic is largely complete, allowing the focus to shift entirely to **refactoring and compatibility**.
 * The creation of the **Example Server** proved highly effective for isolated feature testing before full integration.
