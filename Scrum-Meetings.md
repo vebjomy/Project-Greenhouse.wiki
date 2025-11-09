@@ -305,7 +305,7 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 ## 📅 Sprint 3 Review and Sprint 4 Planning Report
 
 **Date of Meeting:** 07.11.2025
-**Sprint Period (Requirement 1):** 25.10.2025 – 07.11.2025 (Review) / 08.11.2025 – 14.11.2025 (Planning)
+**Sprint Period (Requirement 1):** 25.10.2025 – 07.11.2025 (Review) / 08.11.2025 – 11.11.2025 (Planning)
 **Sprint Goal (Requirement 1):** Achieve **full server-client compatibility** via refactoring and implement **scenario-based simulation logic** (login, roles, verification).
 
 ---
@@ -345,5 +345,18 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 **How Can We Improve (Challenges and Action Items):**
 * **Challenge:** The lack of synchronization between Client API and Server implementation requires a dedicated **refactoring sprint** (Sprint 4) to ensure robust communication.
 * **Action Item:** Vebjarn and Dymitii must conduct a **Code Review** of all network-related functions early in Sprint 4 to eliminate any compatibility issues before the final submission.
+
+---
+---
+
+## 📅 Sprint 4 
+**Date of Meeting:** 11.11.2025
+**Sprint Period:** 12.11.2025 – 21.11.2025
+**Sprint Goal:** 
+
+
+---
+---
+--------
 
 **Back to:** [🏠 Home](../wiki/Home)
