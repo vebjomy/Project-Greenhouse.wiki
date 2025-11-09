@@ -350,13 +350,19 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 ---
 
 ## 📅 Sprint 4 
-**Date of Meeting:** 11.11.2025
-**Sprint Period:** 12.11.2025 – 21.11.2025
-**Sprint Goal:** 
+- **Date of Meeting:** 11.11.2025
+- **Sprint Period:** 12.11.2025 – 21.11.2025
+- **Sprint Goal:** 
+---
+### 1. Team Focus and Responsibilities
+---
+### 2. Work Progress: Issues Planned vs. Completed 
+---
+### 3. Retrospective 
+---
 
 
----
----
+--------
 --------
 
 **Back to:** [🏠 Home](../wiki/Home)
