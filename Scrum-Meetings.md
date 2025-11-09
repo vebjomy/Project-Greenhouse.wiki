@@ -43,6 +43,54 @@ In today's scrum meeting, we will convene to discuss and finalize the project st
 Today we met for our scrum meeting and will be discussing the project structure on GitHub. We will create an issue board and start with the documentation.
 
 
+## 📅 Sprint Report: [Insert Sprint Number, e.g., Sprint 1]
+
+**Date of Meeting:** [Insert Date, e.g., 14.11.2025]
+**Sprint Period:** [Insert Start Date] – [Insert End Date]
+**Sprint Goal (Requirement 1):** [State the main objective, e.g., Achieve basic bi-directional communication over the defined protocol.]
+
+---
+
+### 1. Team Focus and Responsibilities (Requirement 2)
+
+* **Vebjarn (Protocol/Client):** Focused on [Specific task, e.g., implementing the protocol header parsing logic].
+* **Dymitii (Server/Architecture):** Focused on [Specific task, e.g., setting up the asynchronous server socket structure].
+* **Fyob (GUI/Client):** Focused on [Specific task, e.g., integrating the initial client connection status display].
+* **Arkadii (Scrum Master/Docs):** Focused on [Specific task, e.g., documenting the Sequence Diagram and updating the Wiki].
+
+---
+
+### 2. Work Progress: Issues Planned vs. Completed (Requirements 3 & 4)
+
+This sprint was tracked using the following issues on the board.
+
+**Issues Completed:**
+[List the IDs and a brief status summary of issues marked as DONE]
+* **[GHN-XX]:** [Brief description of the completed issue, e.g., Implement basic connection handshake] - *Completed by [Team Member]*
+* **[GHN-YY]:** [Brief description of the completed issue, e.g., Finalize the Protocol Specification in the Appendix] - *Completed by [Team Member]*
+* **[GHN-ZZ]:** [Brief description of the completed issue, e.g., Create the User Class skeleton] - *Completed by [Team Member]*
+
+**Issues Planned But NOT Completed:**
+[List the IDs and a reason for delay]
+* **[GHN-AB]:** [Description, e.g., Implement multi-user authentication logic] - *Reason: Requires server structure refactoring first.*
+
+---
+
+### 3. Retrospective (Requirement 5)
+
+**What Went Well (Successes):**
+* [Example: The server and client teams achieved successful integration much faster than planned.]
+* [Example: The Definition of Done criteria for the 'Protocol Definition' issues were clear and easily verified.]
+
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** [Example: Underestimated the complexity of setting up the multi-threaded simulator environment.]
+* **Action Item:** In the next sprint, we will **break down Simulator tasks** into smaller issues (max 4 hours of work each).
+* **Action Item:** [Team Member] will research [Specific library/tool] to address [Specific issue].
+
+**Next Meeting:** [Date, Time, e.g., 14.11.2025 at 10:30 AM]
+
+---
+
 # Meeting-07-10-2025
 
 **Agenda**:
