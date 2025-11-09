@@ -27,7 +27,6 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 ## 📅 Project Kick-off Report
 
 - **Date of Meeting:** 03.10.2025
-- **Sprint Period:** 04.10.2025 – 07.10.2025
 - **Sprint Goal:** Establish all necessary tools, repository structure, and documentation processes required for successful iterative development.
 
 ---
@@ -163,7 +162,7 @@ The following issues were prioritized for **completion** in Sprint 1:
 ## 📅 Sprint 2 Planning Report
 
 - **Date of Meeting:** 17.10.2025
-- **Sprint Period :** 18.10.2025 – 24.10.2025
+- **Sprint Period :** 15.10.2025 – 21.10.2025
 - **Sprint Goal :** Implement the core **TCP Server logic**, finalize the **Users Class structure**, and define the **network protocol message structure**.
 
 ---
@@ -208,7 +207,7 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 ## 📅 Sprint 2 Review and Sprint 3 Planning Report
 
 - **Date of Meeting:** 24.10.2025
-- **Sprint Period :** 18.10.2025 – 24.10.2025 (Review) / 25.10.2025 – 28.10.2025 (Planning)
+- **Sprint Period :** 18.10.2025 – 24.10.2025 (Review) / 25.10.2025 – 31.10.2025 (Planning)
 - **Sprint Goal :** Finalize **User Logic**, implement **Node Logic** structure, and integrate basic **GUI visualization** features.
 
 ---
@@ -254,7 +253,7 @@ The team prioritized the following key issues for **completion** in Sprint 2:
 ## 📅 Sprint 3 Checkpoint Report
 
 - **Date of Meeting:** 28.10.2025
-- **Sprint Period:** 25.10.2025 – 07.11.2025 (Mid-sprint check)
+- **Sprint Period:** 25.10.2025 – 31.10.2025 (Mid-sprint check)
 - **Sprint Goal:** Mid-Sprint Focus: Define the implementation structure for **Terminal/Command System** and **Information Logging**.
 
 ---
@@ -298,8 +297,8 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 
 ## 📅 Sprint 3 Review and Sprint 4 Planning Report
 
-- **Date of Meeting:** 07.11.2025
-- **Sprint Period :** 25.10.2025 – 07.11.2025 (Review) / 08.11.2025 – 11.11.2025 (Planning)
+- **Date of Meeting:** 28.10.2025
+- **Sprint Period :** 25.10.2025 – 31.10.2025 (Review) / 01.11.2025 – 11.11.2025 (Planning)
 - **Sprint Goal :** Achieve **full server-client compatibility** via refactoring and implement **scenario-based simulation logic** (login, roles, verification).
 
 ---
