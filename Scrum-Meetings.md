@@ -27,7 +27,7 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 ## 📅 Project Kick-off Report
 
 - **Date of Meeting:** 03.10.2025
-- **Sprint Period:** 04.10.2025 – 7.10.2025
+- **Sprint Period:** 04.10.2025 – 07.10.2025
 - **Sprint Goal:** Establish all necessary tools, repository structure, and documentation processes required for successful iterative development.
 
 ---
