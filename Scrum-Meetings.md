@@ -27,12 +27,12 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 ## 📅 Project Kick-off Report
 
 **Date of Meeting:** 03.10.2025
-**Sprint Period (Requirement 1):** N/A (Kick-off)
+**Sprint Period:** 04.10.2025 – 7.10.2025
 **Sprint Goal (Requirement 1):** Establish all necessary tools, repository structure, and documentation processes required for successful iterative development.
 
 ---
 
-### 1. Team Focus and Responsibilities (Requirement 2)
+### 1. Team Focus and Responsibilities
 
 * **Vebjarn (Protocol/Client):** Confirmed lead on Protocol Definition and Client-side communication logic.
 * **Dymitii (Server/Architecture):** Confirmed lead on Server Architecture and core network implementation.
@@ -41,7 +41,7 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 
 ---
 
-### 2. Initial Work Breakdown (Requirements 3 & 4)
+### 2. Initial Work Breakdown
 
 The team focused on initial setup issues required to start the first Sprint.
 
@@ -55,7 +55,7 @@ The team focused on initial setup issues required to start the first Sprint.
 
 ---
 
-### 3. Retrospective (Requirement 5)
+### 3. Retrospective 
 
 **What Went Well (Successes):**
 * Achieved swift consensus on tools (Git, GitHub, Wiki) and established a clear repository structure.
@@ -65,6 +65,7 @@ The team focused on initial setup issues required to start the first Sprint.
 * **Challenge:** Ensure that future issues defined are small enough (less than two days of work) and include a measurable "Definition of Done."
 * **Action Item:** In the next meeting, we will define the technical requirements for the first core component to ensure issues are highly specific.
 
+---
 ---
 ## 📅 Sprint Planning Report: Sprint 1
 
