@@ -82,8 +82,8 @@ The team focused on initial setup issues required to start the first Sprint.
 
 * **Vebjarn (Protocol/Client):** Focused on defining the **protocol requirements** based on the chosen sensors/actuators.
 * **Dymitii (Server/Architecture):** Focused on implementing the **EnvironmentSimulator** (core logic for Temp/Hum/pH/Light simulation).
-* **Fyob (GUI/Client):** Focused on creating the **initial GUI prototype/wireframe** and layout based on the determined data points.
-* **Arkadii (Scrum Master/Docs):**Focused on creating the **initial GUI prototype/wireframe** and layout based on the determined data points.
+* **Fyob (Docs/Client):** Focused on creating the **initial GUI prototype/wireframe** and layout based on the determined data points.
+* **Arkadii (Scrum Master/Docs/GUI):**Focused on creating the **initial GUI prototype/wireframe** and layout based on the determined data points.
 
 ---
 
@@ -126,8 +126,8 @@ The following issues were prioritized for **completion** in Sprint 1:
 
 * **Vebjarn (Protocol/Client):** Focused on integrating the **Simulator output** into the Client API for display.
 * **Dymitii (Server/Architecture):** Focused on finalizing the **Environment Simulator** implementation and moving on to the basic **Server socket logic**.
-* **Fyob (GUI/Client):** Focused on fixing **GUI bugs/refinements** and planning the connection status verification system.
-* **Arkadii (Scrum Master/Docs):** Focused on creating the **Domain, UML, and Use Case Diagrams** required by the documentation.
+* **Fyob (Docs/Client):** FFocused on creating the **Domain, UML, and Use Case Diagrams** required by the documentation.
+* **Arkadii (Scrum Master/GUI):**  Focused on fixing **GUI bugs/refinements** and planning the connection status verification system.
 
 ---
 
@@ -135,16 +135,16 @@ The following issues were prioritized for **completion** in Sprint 1:
 
 **Issues Completed (Review of Sprint 1):**
 * **[S1-002]:** Implement the core **EnvironmentSimulator** logic to output random values. - *Completed by Dymitii (Success!)*
-* **[S1-003]:** Create the first **non-functional GUI prototype** covering all data points. - *Completed by Fyob (Success!)*
-* **[S1-004]:** Complete and document the high-level **Project Architecture Outline**. - *Completed by Arkadii (Success!)*
+* **[S1-003]:**  Complete and document the high-level **Project Architecture Outline**.- *Completed by Fyob (Success!)*
+* **[S1-004]:** Create the first **non-functional GUI prototype** covering all data points. - *Completed by Arkadii (Success!)*
 
 **Issues Planned But NOT Completed (Moving to Sprint 2):**
 * **[S1-001]:** Define the final list and data range for all primary sensors and actuators. - *Reason: Requires minor refinement based on Simulator output data types; moved to Sprint 2.*
 
 **Planned Issues (For Sprint 2):**
-* **[S2-001]:** Fix all identified **minor GUI layout bugs** and finalize the design. *(Assigned to Fyob)*
+* **[S2-001]:** Fix all identified **minor GUI layout bugs** and finalize the design. *(Assigned to Arkadii)*
 * **[S2-002]:** Implement basic **Server connection status verification** in the GUI (Online/Offline display). *(Assigned to Vebjarn)*
-* **[S2-003]:** Create and upload **Domain and Use Case Diagrams** to the Appendix. *(Assigned to Arkadii)*
+* **[S2-003]:** Create and upload **Domain and Use Case Diagrams** to the Appendix. *(Assigned to Eyob)*
 * **[S2-004]:** Define the **branch workflow** for all members (e.g., feature branches for each Issue ID). *(Assigned to Dymitii)*
 
 ---
