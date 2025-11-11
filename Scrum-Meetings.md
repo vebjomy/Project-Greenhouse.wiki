@@ -341,8 +341,8 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 * Agreement on using a structured **JSON format for logging and data saving** will significantly aid debugging and documentation.
 
 **How Can We Improve (Challenges and Action Items):**
-* **Challenge:** The Terminal and Command System requires highly coordinated effort between the protocol (Vebjarn) and GUI (Fyob).
-* **Action Item:** Vebjarn and Fyob will hold a **dedicated 30-minute session** to define the exact command syntax before implementing the final Terminal logic.
+* **Challenge:** The Terminal and Command System requires highly coordinated effort between the protocol (Vebjarn) and GUI (Arkadii).
+* **Action Item:** Vebjarn and Arkadii will hold a **dedicated 30-minute session** to define the exact command syntax before implementing the final Terminal logic.
 
 --- 
 ---
@@ -359,7 +359,7 @@ We reviewed progress on existing Sprint 3 issues and defined new ones based on t
 
 * **Vebjarn (Protocol/Client):** Focused on **refactoring the Client API** to ensure full compatibility with the implemented server logic.
 * **Dymitii (Server/Architecture):** Focused on implementing the **Simulator Scenario Logic** (default/two alternatives).
-* **Fyob (GUI/Client):** Focused on integrating the **online verification status** and final **User Class features** (login, verification, roles) into the GUI.
+* **Eyob (GUI/Client):** Focused on integrating the **online verification status** and final **User Class features** (login, verification, roles) into the GUI.
 * **Arkadii (Scrum Master/Docs):** Focused on documenting the **Simulator's three-scenario planning** and updating the Wiki.
 
 ---
