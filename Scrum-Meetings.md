@@ -35,11 +35,12 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 
 The following core technical areas were assigned to ensure every member demonstrates expertise in network protocols and programming:
 
-Member                                                    Focus Area
-* **Vebjørn                                             **Server Implementation**, **Environment Simulator** logic, and **project structure**.
-* **Dymitri (Server/Protocol/Architecture/Docs):** Lead on **Protocol Definition**, **Network Architecture**, and **Client-Server Communication** implementation.
-* **Eyob (Client/Docs/Architecture):** Lead on **User Class Logic** (authentication, roles) and **Client Integration** (ensuring data flows correctly to the UI) and Databas.
-* **Arkadii (Scrum Master/GUI/Client/Architecture):** Lead on **GUI Development** (UI/UX), **Client Logic**, and **Scrum Process** management.
+| Member | Focus Area |
+|---------|-------------|
+| **Vebjørn** | Server Implementation, Environment Simulator Logic, Project Structure |
+| **Dymitri** | Protocol Definition, Network Architecture, Client-Server Communication |
+| **Eyob** | User Class Logic (Authentication, Roles), Client Integration, Database |
+| **Arkadii** | GUI Development (UI/UX), Client Logic, Scrum Process Management |
 
 ---
 
