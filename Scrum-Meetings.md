@@ -37,7 +37,7 @@ The following core technical areas were assigned to ensure every member demonstr
 
 * **Vebjørn (Server/Client/Architecture):** Lead on **Server Implementation**, **Environment Simulator** logic, and **project structure**.
 * **Dymitri (Server/Protocol/Architecture/Docs):** Lead on **Protocol Definition**, **Network Architecture**, and **Client-Server Communication** implementation.
-* **Eyob (Client/Docs):** Lead on **User Class Logic** (authentication, roles) and **Client Integration** (ensuring data flows correctly to the UI).
+* **Eyob (Client/Docs/Architecture):** Lead on **User Class Logic** (authentication, roles) and **Client Integration** (ensuring data flows correctly to the UI) and Databas.
 * **Arkadii (Scrum Master/GUI/Client/Architecture):** Lead on **GUI Development** (UI/UX), **Client Logic**, and **Scrum Process** management.
 
 ---
