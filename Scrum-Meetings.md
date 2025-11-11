@@ -83,7 +83,7 @@ The team focused on initial setup issues required to start the first Sprint.
 * **Vebjarn (Protocol/Client):** Focused on defining the **protocol requirements** based on the chosen sensors/actuators.
 * **Dymitii (Server/Architecture):** Focused on implementing the **EnvironmentSimulator** (core logic for Temp/Hum/pH/Light simulation).
 * **Fyob (GUI/Client):** Focused on creating the **initial GUI prototype/wireframe** and layout based on the determined data points.
-* **Arkadii (Scrum Master/Docs):** Focused on documenting the **project architecture outline** and planning future sprints.
+* **Arkadii (Scrum Master/Docs):**Focused on creating the **initial GUI prototype/wireframe** and layout based on the determined data points.
 
 ---
 
