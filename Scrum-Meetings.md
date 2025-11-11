@@ -49,12 +49,60 @@ The following core technical areas were assigned to ensure every member demonstr
 The team focused on initial setup issues required to start the first Sprint.
 
 **Issues Completed:**
-* **[SETUP-001]:** Finalize project structure on GitHub. - *Completed by Dymitii*
-* **[SETUP-002]:** Create Issue Board and define basic workflow (To Do, In Progress, Done). - *Completed by Arkadii*
-* **[SETUP-003]:** Create basic Wiki structure and templates for future Sprint Reports. - *Completed by Arkadii*
+* **[Issue-1]:** Finalize project structure on GitHub. - *Completed by Dymitii*
+* **[Issue-2]:** Create Issue Board and define basic workflow (To Do, In Progress, Done). - *Completed by Arkadii*
+* **[Issue-3]:** Create basic Wiki structure and templates for future Sprint Reports. - *Completed by Arkadii*
 
 **Issues Planned But NOT Completed:**
 * N/A (All initial setup tasks were completed in the meeting).
+
+---
+
+### 3. Retrospective 
+
+**What Went Well (Successes):**
+* Achieved swift consensus on tools (Git, GitHub, Wiki) and established a clear repository structure.
+* All technical roles were clearly defined, ensuring coverage of network protocols and programming.
+
+**How Can We Improve (Challenges and Action Items):**
+* **Challenge:** Ensure that future issues defined are small enough (less than two days of work) and include a measurable "Definition of Done."
+* **Action Item:** In the next meeting, we will define the technical requirements for the first core component to ensure issues are highly specific.
+
+---
+---
+## 📅 Sprint Planning Report: Sprint 1
+
+- **Date of Meeting:** 07.10.2025
+- **Sprint Period:** 08.10.2025 – 14.10.2025
+- **Sprint Goal:** Successfully implement and test the core **Environment Simulator** component and finalize the **initial GUI wireframe** and project architecture outline.
+
+---
+
+### 1. Team Focus and Responsibilities 
+
+| Member | Focus Area |
+|---------|-------------|
+| **Vebjørn** | defining the **protocol requirements** based on the chosen sensors/actuators |
+| **Dymitri** | implementing the **EnvironmentSimulator** (core logic for Temp/Hum/pH/Light simulation) |
+| **Eyob**    | creating the **initial GUI prototype/wireframe** and layout based on the determined data points. |
+| **Arkadii** | documenting the **project architecture outline** and planning future sprints. |
+
+
+
+---
+
+### 2. Work Breakdown and Planned Issues 
+
+The following issues were prioritized for **completion** in Sprint 1:
+
+**Planned Issues (To Be Completed in Sprint 1):**
+* **[Issue-1]:** Define the final list and data range for all primary sensors and actuators. *(Assigned to Vebjarn)*
+* *[Issue-2]:** Implement the core EnvironmentSimulator logic to output random, changing float values. *(Assigned to Dymitii)*
+* *[Issue-3]:** Create the first **non-functional GUI prototype** covering all data points. *(Assigned to Fyob)*
+* **[Issue-4]:** Complete and document the high-level **Project Architecture Outline** in the Wiki. *(Assigned to Arkadii)*
+
+**Issues Planned But NOT Completed:**
+* N/A (This is planning; progress will be reported in the next meeting).
 
 ---
 
