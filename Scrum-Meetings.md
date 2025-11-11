@@ -94,8 +94,8 @@ The following issues were prioritized for **completion** in Sprint 1:
 **Planned Issues (To Be Completed in Sprint 1):**
 * **[S1-001]:** Define the final list and data range for all primary sensors and actuators. *(Assigned to Vebjarn)*
 * **[S1-002]:** Implement the core EnvironmentSimulator logic to output random, changing float values. *(Assigned to Dymitii)*
-* **[S1-003]:** Create the first **non-functional GUI prototype** covering all data points. *(Assigned to Fyob)*
-* **[S1-004]:** Complete and document the high-level **Project Architecture Outline** in the Wiki. *(Assigned to Arkadii)*
+* **[S1-003]:** Complete and document the high-level **Project Architecture Outline** in the Wiki. *(Assigned to Fyob)*
+* **[S1-004]:** Create the first **non-functional GUI prototype** covering all data points. *(Assigned to Arkadii)*
 
 **Issues Planned But NOT Completed:**
 * N/A (This is planning; progress will be reported in the next meeting).
