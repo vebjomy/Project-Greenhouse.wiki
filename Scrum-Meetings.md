@@ -44,7 +44,7 @@ The roles are clearly defined based on project necessities (Server/Client/Networ
 
 **Issues Completed:**
 * **[Issue-1]:** Finalize project structure on GitHub (main branches, `.gitignore`). - *Completed by Dymitri*
-* **[Issue-2]:** Create Issue Board and define basic workflow (To Do, In Progress, Done). - *Completed by Arkadii*
+* **[Issue-2]:** Create Issue Board and define basic workflow (To Do, In Progress, Done). - *Completed by Eyob*
 * **[Issue-3]:** Create basic Wiki structure and templates for future Sprint Reports and Architecture. - *Completed by Arkadii*
 * **[Issue-4]:** Define the final **Tech Stack** (Programming Language, GUI Library, DB Choice). - *Completed by Vebjørn*
 
@@ -80,7 +80,7 @@ The roles are clearly defined based on project necessities (Server/Client/Networ
 
 ### 2. Work Breakdown and Planned Issues 
 
-**Planned Issues (To Be Completed in Sprint 1):**
+**Planned Issues:**
 * **[S1-001]:** Define the final list and data range for all primary sensors and actuators. *(Assigned to Vebjørn)*
 * **[S1-002]:** Implement the core **EnvironmentSimulator** logic to output random, changing float values. *(Assigned to Dymitri)*
 * **[S1-003]:** Complete and document the high-level **Project Architecture Outline** in the Wiki. *(Assigned to Eyob)*
@@ -92,11 +92,11 @@ The roles are clearly defined based on project necessities (Server/Client/Networ
 
 ### 3. Retrospective 
 
-**What Went Well (Successes):**
+**What Went Well:**
 * Achieved full consensus on the necessary sensors and actuators for the simulation.
 * Actionable issues were created for all core components (Simulator, Protocol, GUI, Architecture).
 
-**How Can We Improve (Challenges and Action Actions):**
+**How Can We Improve :**
 * **Challenge:** The newly created **[S1-005] Protocol Packet Definition** is essential. We must ensure it is completed early.
 * **Action Item:** Vebjørn and Dymitri will sync immediately upon starting Sprint 1 to complete the **protocol definition** to unblock Server and Client development.
 
@@ -117,7 +117,7 @@ The roles are clearly defined based on project necessities (Server/Client/Networ
 
 ### 2. Work Progress: Issues Planned vs. Completed
 
-**Issues Completed (Review of Sprint 1):**
+**Issues Completed :**
 * **[S1-002]:** Implement the core **EnvironmentSimulator** logic to output random values. - *Completed by Dymitri (Success!)*
 * **[S1-003]:** Complete and document the high-level **Project Architecture Outline**. - *Completed by Eyob (Success!)*
 * **[S1-004]:** Create the first **non-functional GUI prototype** covering all data points. - *Completed by Arkadii (Success!)*
@@ -126,7 +126,7 @@ The roles are clearly defined based on project necessities (Server/Client/Networ
 **Issues Planned But NOT Completed (Moving to Sprint 2):**
 * **[S1-001]:** Define the final list and data range for all primary sensors and actuators. - *Reason: Completed, but requires minor refinement based on finalized Simulator output data types; moved to Sprint 2 for final sign-off.*
 
-**Planned Issues (For Sprint 2):**
+**Planned Issues :**
 * **[S2-001]:** Implement basic **Server socket logic** to host the Environment Simulator. *(Assigned to Vebjørn)*
 * **[S2-002]:** Implement basic **Client socket logic** to connect and receive raw data packets. *(Assigned to Dymitri)*
 * **[S2-003]:** Fix all identified **minor GUI layout bugs** and finalize the design. *(Assigned to Arkadii)*
@@ -136,11 +136,11 @@ The roles are clearly defined based on project necessities (Server/Client/Networ
 
 ### 3. Retrospective 
 
-**What Went Well (Successes):**
+**What Went Well :**
 * The team successfully delivered the two primary components (Simulator and GUI prototype) and, crucially, defined the **Network Protocol** in Sprint 1.
 * The decision to use **separate feature branches** for all development tasks was solidified, minimizing future merge conflicts.
 
-**How Can We Improve (Challenges and Action Items):**
+**How Can We Improve :**
 * **Challenge:** Diagrams (Domain, UML, Use Case) should have been started sooner to guide development. The lack of a clear Domain Model could lead to data structure misalignment between the Server and Client.
 * **Action Item:** Eyob will prioritize creating the **Domain Diagram** in the first two days of Sprint 2 to help clarify data structures and entities for the team before socket integration.
 
