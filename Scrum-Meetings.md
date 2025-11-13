@@ -23,7 +23,7 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 
 ---
 ---
-## 📅 Project Kick-off Report 
+## 📅 Project Kick-off Report 
 
 - **Date of Meeting:** 03.10.2025
 - **Sprint Goal:** Establish all necessary tools, repository structure, and initial documentation required for successful iterative development.
@@ -32,12 +32,12 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 
 The roles are clearly defined based on project necessities and individual contributions:
 
-| Member | Role & Core Focus Area | Rationale |
+| Member | Role & Core Focus Area | Rationale (Revised to reflect actual project focus) |
 |---------|-------------|-------------|
-| **Vebjørn** | **Server Lead & Simulation Architect** | **Environment Simulator Logic**, Server Implementation, Core System Architecture |
-| **Dymitri** | **Network Engineer & Protocol Lead** | **Network Protocol Design**, Client-Server Communication, Socket Implementation, Wiki Documentation |
-| **Eyob** | **Documentation Lead & User Logic** | **User Class Logic** (Authentication, Roles), Database Structure, **Diagrams & Presentations**, Documentation |
-| **Arkadii** | **GUI Lead & Full-Stack Developer** | **GUI Development** (UI/UX), Client Logic, Server Integration, Wiki Structure |
+| **Vebjørn** | **Server Lead & Simulation Architect** | **Core System Architecture**, Server Implementation, **Environment Simulator Logic**, Node Management, Server-Side Command Execution. |
+| **Dymitri** | **Network Engineer & Data Lead** | **Network Protocol Specification**, Server-side **User Authentication**, **Information Logging**, Simulation Scenarios. |
+| **Eyob** | **Documentation Lead & User System** | **User Class Logic** (Authentication, Roles), **Database Structure** definition, **Diagrams & Presentations**, Project Documentation. |
+| **Arkadii** | **GUI Lead & Client Developer** | **GUI Development** (UI/UX), **Client Logic**, Server Connection Handling, Client Command/Terminal System. |
 
 ### 2. Initial Work Breakdown
 
@@ -47,7 +47,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[Issue-3]:** Create basic Wiki structure and templates for future documentation. - *Completed by Arkadii*
 * **[Issue-4]:** Define the final **Tech Stack** (Programming Language, GUI Library, DB Choice). - *Completed by Vebjørn*
 
-### 3. Retrospective 
+### 3. Retrospective 
 
 **What Went Well (Successes):**
 * Achieved swift consensus on tools and established clear repository structure
@@ -59,13 +59,13 @@ The roles are clearly defined based on project necessities and individual contri
 
 ---
 
-## 📅 Sprint Planning Report: Sprint 1 
+## 📅 Sprint Planning Report: Sprint 1 
 
 - **Date of Meeting:** 07.10.2025
 - **Sprint Period:** 08.10.2025 – 14.10.2025
 - **Sprint Goal:** Implement the core **Environment Simulator** logic, define the **network protocol requirements**, and create initial documentation structure.
 
-### 1. Team Focus and Responsibilities 
+### 1. Team Focus and Responsibilities 
 
 | Member | Focus Area |
 |---------|-------------|
@@ -74,7 +74,7 @@ The roles are clearly defined based on project necessities and individual contri
 | **Eyob** | **Project Architecture Outline** and **Domain Model** documentation |
 | **Arkadii** | **Initial GUI prototype/wireframe** and interface design |
 
-### 2. Work Breakdown and Planned Issues 
+### 2. Work Breakdown and Planned Issues 
 
 **Planned Issues:**
 * **[S1-001]:** Define the final list and data range for all primary sensors and actuators. *(Assigned to Vebjørn)*
@@ -83,7 +83,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S1-004]:** Create the first **non-functional GUI prototype** covering all data points. *(Assigned to Arkadii)*
 * **[S1-005]:** Define the initial **Network Packet Structure** for the Simulator Data. *(Assigned to Dymitri)*
 
-### 3. Retrospective 
+### 3. Retrospective 
 
 **What Went Well:**
 * Clear division of responsibilities based on individual expertise
@@ -94,13 +94,13 @@ The roles are clearly defined based on project necessities and individual contri
 
 ---
 
-## 📅 Sprint 1 Review and Sprint 2 Planning Report 
+## 📅 Sprint 1 Review and Sprint 2 Planning Report 
 
 - **Date of Meeting:** 14.10.2025
 - **Sprint Period:** 15.10.2025 – 21.10.2025
 - **Sprint Goal:** **Integrate the Environment Simulator with basic Server socket**, implement **connection status verification** in GUI, and complete **initial project diagrams**.
 
-### 1. Team Focus and Responsibilities 
+### 1. Team Focus and Responsibilities 
 
 | Member | Focus Area |
 |---------|-------------|
@@ -128,7 +128,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S2-005]:** Define and document **branch workflow**. *(Assigned to Dymitri)*
 * **[S2-006]:** Implement **Server connection status verification** in GUI. *(Assigned to Arkadii)*
 
-### 3. Retrospective 
+### 3. Retrospective 
 
 **What Went Well:**
 * Successful delivery of primary components (Simulator and GUI prototype)
@@ -157,10 +157,10 @@ The roles are clearly defined based on project necessities and individual contri
 ### 2. Work Breakdown and Planned Issues
 
 **Planned Issues:**
-* **[S2-005]:** Implement **TCP server socket** with multiclient support. *(Assigned to Vebjørn)*
-* **[S2-006]:** Define **User Class** fields (username, password, roles). *(Assigned to Eyob)*
-* **[S2-007]:** **Merge GUI feature branch** into Main. *(Assigned to Arkadii)*
-* **[S2-008]:** Write **Protocol Specification document**. *(Assigned to Dymitri)*
+* **[S2-007]:** Implement **TCP server socket** with multiclient support. *(Assigned to Vebjørn)*
+* **[S2-008]:** Define **User Class** fields (username, password, roles). *(Assigned to Eyob)*
+* **[S2-009]:** **Merge GUI feature branch** into Main. *(Assigned to Arkadii)*
+* **[S2-010]:** Write **Protocol Specification document** (first draft). *(Assigned to Dymitri)*
 
 ### 3. Retrospective
 
@@ -191,12 +191,12 @@ The roles are clearly defined based on project necessities and individual contri
 ### 2. Work Progress: Issues Planned vs. Completed
 
 **Issues Completed:**
-* **[S2-005]:** Implement **TCP server socket** with multiclient support. - *Completed by Vebjørn*
-* **[S2-007]:** **Merge GUI feature branch** into Main. - *Completed by Arkadii*
+* **[S2-007]:** Implement **TCP server socket** with multiclient support. - *Completed by Vebjørn*
+* **[S2-009]:** **Merge GUI feature branch** into Main. - *Completed by Arkadii*
 
 **Issues Moving to Sprint 3:**
-* **[S2-006]:** Define **User Class** fields - *Moved to Sprint 3*
-* **[S2-008]:** **Protocol Specification document** - *Moved to Sprint 3*
+* **[S2-008]:** Define **User Class** fields - *Moved to Sprint 3*
+* **[S2-010]:** **Protocol Specification document** (Draft) - *Moved to Sprint 3*
 
 **Planned Issues for Sprint 3:**
 * **[S3-001]:** Implement **User Authentication** on server side. *(Assigned to Dymitri)*
@@ -279,10 +279,12 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S3-008]:** Complete **Protocol Specification document**. - *Completed by Dymitri*
 
 **Planned Issues for Sprint 4:**
-* **[S4-001]:** **Refactor Client API** for server compatibility. *(Assigned to Vebjørn)*
-* **[S4-002]:** Implement **3-Scenario Logic** in EnvironmentSimulator. *(Assigned to Dymitri)*
-* **[S4-003]:** Integrate **GUI verification system** for online status. *(Assigned to Arkadii)*
+* **[S4-001]:** **Refactor Client API** for server compatibility and asynchronous data receiving. *(Assigned to Vebjørn)*
+* **[S4-002]:** Implement **3-Scenario Logic** in EnvironmentSimulator (e.g., Drought, Heatwave). *(Assigned to Dymitri)*
+* **[S4-003]:** Integrate **GUI verification system** for online status and real-time data display. *(Assigned to Arkadii)*
 * **[S4-004]:** Implement **User Login/Role management** in GUI. *(Assigned to Eyob)*
+* **[S4-005]:** Implement client-side logic to **send commands** (e.g., node creation/delete) to the server. *(Assigned to Arkadii)*
+* **[S4-006]:** Implement server-side **command parsing and execution** (e.g., create/delete node from client command). *(Assigned to Vebjørn)*
 
 ### 3. Retrospective
 
@@ -292,22 +294,125 @@ The roles are clearly defined based on project necessities and individual contri
 
 **How Can We Improve:**
 * **Action Item:** Vebjørn and Dymitri to conduct **Code Review** of network functions early in Sprint 4
----
+
 ---
 
-## 📅 Sprint 4 
+## 📅 Sprint 4 Checkpoint Report (Revised)
+
 - **Date of Meeting:** 11.11.2025
-- **Sprint Period:** 12.11.2025 – 21.11.2025
-- **Sprint Goal:** 
----
+- **Sprint Period:** 08.11.2025 – 14.11.2025
+- **Sprint Goal:** Achieve **full server-client compatibility** and implement **scenario-based simulation logic**.
+
 ### 1. Team Focus and Responsibilities
----
-### 2. Work Progress: Issues Planned vs. Completed 
----
-### 3. Retrospective 
+
+| Member | Focus Area |
+|---------|-------------|
+| **Vebjørn** | **Client API Refactoring** and **Command Execution** (S4-001, S4-006) |
+| **Dymitri** | **Simulator Scenario Logic** implementation (S4-002) |
+| **Eyob** | **User Login/Role management** in GUI (S4-004) |
+| **Arkadii** | **GUI Online Status** and **Command Sending Logic** (S4-003, S4-005) |
+
+### 2. Work Progress: Issues Planned vs. Completed
+
+**Issues Completed (Since 07.11.2025):**
+* **[S4-003]:** Integrate **GUI verification system** for online status and real-time data display. - *Completed by Arkadii*
+* **[S4-004]:** Implement **User Login/Role management** in GUI. - *Completed by Eyob*
+
+**Issues In Progress:**
+* **[S4-001]:** Refactor Client API for server compatibility. - *Vebjørn*
+* **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Dymitri*
+* **[S4-005]:** Implement client-side logic to send commands. - *Arkadii*
+* **[S4-006]:** Implement server-side command parsing and execution. - *Vebjørn*
+
+### 3. Retrospective
+
+**What Went Well:**
+* Successful integration of the User Login feature into the GUI.
+* Initial server connection status is stable.
+
+**How Can We Improve:**
+* **Action Item:** Vebjørn and Arkadii must collaborate closely to synchronize S4-005 and S4-006 to ensure command system compatibility by end of sprint.
+
 ---
 
+## 📅 Sprint 4 Review and Sprint 5 Planning Report
 
+- **Date of Meeting:** 14.11.2025
+- **Sprint Period:** 15.11.2025 – 21.11.2025
+- **Sprint Goal:** Implement **Data Visualization** (Statistics/Logging display), complete **user management features**, and prepare **final project deliverables**.
 
+### 1. Team Focus and Responsibilities
+
+| Member | Focus Area |
+|---------|-------------|
+| **Vebjørn** | **Final System Testing** and Simulation parameter refinement |
+| **Dymitri** | **Statistics Data Retrieval** from log files |
+| **Eyob** | **User Management (Admin CRUD)** and final documentation review |
+| **Arkadii** | **Statistics View** development and UI polish |
+
+### 2. Work Progress: Issues Planned vs. Completed
+
+**Issues Completed:**
+* **[S4-001]:** Refactor Client API for server compatibility. - *Completed by Vebjørn*
+* **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Completed by Dymitri*
+* **[S4-005]:** Implement client-side logic to send commands. - *Completed by Arkadii*
+* **[S4-006]:** Implement server-side command parsing and execution. - *Completed by Vebjørn*
+
+**Planned Issues for Sprint 5:**
+* **[S5-001]:** Implement **data retrieval logic** (e.g., GetLastValues) from log files for statistics. *(Assigned to Dymitri)*
+* **[S5-002]:** Create and populate the **Statistics View** (charts/graphs) in the GUI. *(Assigned to Arkadii)*
+* **[S5-003]:** Implement **User Management features** in the Users View (CRUD for Admin users). *(Assigned to Eyob)*
+* **[S5-004]:** Conduct **End-to-End System Testing** (Server, Client, Protocol, Scenarios). *(Assigned to Vebjørn)*
+* **[S5-005]:** Finalize and review all **Wiki documentation** and diagrams. *(Assigned to Eyob)*
+* **[S5-006]:** Prepare **Final Project Presentation/Video** materials. *(Assigned to Eyob and Arkadii)*
+
+### 3. Retrospective
+
+**What Went Well:**
+* The core server-client communication and command system are fully functional.
+* The scenario-based simulation provides realistic data for testing.
+
+**How Can We Improve:**
+* **Action Item:** Eyob and Dymitri must quickly coordinate the data fields needed for the statistics view (S5-001/S5-002).
+
+---
+
+## 📅 Sprint 5 Checkpoint Report (Final)
+
+- **Date of Meeting:** 21.11.2025
+- **Sprint Period:** 15.11.2025 – 21.11.2025
+- **Sprint Goal:** Implement **Data Visualization** (Statistics/Logging display), complete **user management features**, and prepare **final project deliverables**.
+
+### 1. Team Focus and Responsibilities
+
+| Member | Focus Area |
+|---------|-------------|
+| **Vebjørn** | **System Testing** and bug fixes |
+| **Dymitri** | **Statistics Data Retrieval** and final data integrity checks |
+| **Eyob** | **Documentation Finalization** and Presentation Prep |
+| **Arkadii** | **Statistics View** polish and minor UI bug fixes |
+
+### 2. Work Progress: Issues Planned vs. Completed
+
+**Issues Completed:**
+* **[S5-001]:** Implement data retrieval logic from log files for statistics. - *Completed by Dymitri*
+* **[S5-002]:** Create and populate the Statistics View (charts/graphs) in the GUI. - *Completed by Arkadii*
+* **[S5-003]:** Implement User Management features in the Users View (CRUD for Admin users). - *Completed by Eyob*
+* **[S5-004]:** Conduct End-to-End System Testing. - *Completed by Vebjørn*
+* **[S5-005]:** Finalize and review all Wiki documentation and diagrams. - *Completed by Eyob*
+* **[S5-006]:** Prepare Final Project Presentation/Video materials. - *Completed by Eyob and Arkadii*
+
+### 3. Retrospective
+
+**What Went Well:**
+* All major features, including the complex data visualization and admin user management, were completed on schedule.
+* The final system test passed successfully.
+
+**How Can We Improve:**
+* **Action Item:** Ensure all team members have access to the final presentation materials for review before the deadline.
+
+---
+---
 
 **Back to:** [🏠 Home](../wiki/Home)
+```
