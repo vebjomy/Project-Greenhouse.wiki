@@ -1,104 +1,144 @@
-# ✅ Smart Farm Project — Checkpoint Progress
-
-This checklist helps the team track development progress and ensure that all project requirements are completed before final delivery.
-
----
+# ✅ Smart Farm Project – Feature Status
 
 ## 🌱 Core Features
 
-- [ ] **Simulation of Smart Farm**
-  - Simulate multiple smart nodes (sensors + actuators)
-  - Each node sends sensor data and executes commands
+- [x] **Simulation of Smart Farm**
+  - [x] Simulate multiple smart nodes (sensors + actuators)
+  - [x] Each node sends sensor data and executes commands
+  - [x] Demo node pre-configured (node-1)
 
-- [ ] **Application Layer Protocol**
-  - Design and describe a custom protocol (`protocol.md`)
-  - Define message structure, headers, and supported commands
-  - Describe error handling and scalability considerations
+- [x] **Application Layer Protocol**
+  - [x] Custom TCP-based protocol documented in `protocol.md`
+  - [x] JSON message format with newline delimiters
+  - [x] Comprehensive error handling and ACK system
+  - [x] 20+ message types implemented
 
-- [ ] **Socket Implementation**
-  - [ ] Implement protocol over TCP sockets  
-  - [ ] Implement protocol over UDP sockets *(if applicable)*  
-  - [x] Decide transport type (TCP/UDP) and document the reasoning
+- [x] **Socket Implementation**
+  - [x] TCP sockets implemented (port 5555)
+  - [x] Multi-threaded server architecture
+  - [x] Asynchronous client API
 
-- [ ] **Scalability**
-  - [ ] Support multiple sensor nodes  
-  - [ ] Support multiple control panels  
-  - [ ] Allow adding new sensor/command types easily
+- [x] **Scalability**
+  - [x] Support multiple sensor nodes (tested with 10+)
+  - [x] Support multiple control panels (concurrent connections)
+  - [x] Easy to add new sensor/actuator types (protocol-level)
 
 ---
 
-## 🔄 Data Flow & Architecture
+## 📄 Data Flow & Architecture
 
-- [ ] **Data Flow Model**
-  - [ ] Choose between `pull`, `push`, or `pub-sub`
-  - [ ] Define which component acts as *client* and *server*
-  - [ ] Document this architecture clearly
+- [x] **Data Flow Model**
+  - [x] Hybrid push/pull model
+  - [x] Client = initiator, Server = responder
+  - [x] Real-time push for sensor_update
+  - [x] Architecture documented with diagrams
 
-- [ ] **Unique Node Identification**
-  - [ ] Each node has a unique ID (manual or automatic)
-  - [ ] Control panel can identify and list all active nodes
+- [x] **Unique Node Identification**
+  - [x] Auto-generated IDs (node-1, node-2, ...)
+  - [x] Control panel can list all active nodes
+  - [x] Node selection via UI
 
-- [ ] **Sensor & Actuator Functionality**
-  - [ ] Nodes can *measure* (e.g. temperature, humidity)
-  - [ ] Nodes can *act* (e.g. fan, heater, irrigation)
-  - [ ] Add support for command execution per node
+- [x] **Sensor & Actuator Functionality**
+  - [x] Sensors: Temperature, Humidity, Light, pH
+  - [x] Actuators: Fan, Water Pump, CO₂, Window
+  - [x] Real-time value simulation with physics model
+  - [x] Command execution with instant feedback
 
 ---
 
 ## 💻 User Interface
 
 - [x] **Display Node Data**
-  - [ ] Show a list of all connected nodes
-  - [ ] Show live sensor readings and actuator status
+  - [x] List of all connected nodes
+  - [x] Live sensor readings with color-coded status
+  - [x] Actuator status indicators
 
-- [ ] **Send Commands**
-  - [ ] User can send a command to a specific node
-  - [ ] Example: “Turn on fan on Node 5”
+- [x] **Send Commands**
+  - [x] User can send commands to specific nodes
+  - [x] Control all actuators (Fan, Pump, CO₂, Window)
+  - [x] Visual feedback on command execution
 
-- [ ] **User and Server sctructure**
-  - [ ] Admin have choice to choose server , farm not need to 
-  - [ ] Simple json database
+- [x] **User and Server Structure**
+  - [x] User authentication (login/register)
+  - [x] Role-based access (admin/user)
+  - [x] JSON-based user database
+  - [x] Admin panel for user management
+
 ---
 
 ## 🧠 Code Quality & Documentation
 
-- [ ] **Code Quality**
-  - [ ] Clean, modular, and well-commented code  
-  - [ ] Avoid duplicated or hardcoded logic  
+- [x] **Code Quality**
+  - [x] Clean, modular, well-commented code
+  - [x] MVC architecture (Client)
+  - [x] Separation of concerns (Server)
+  - [x] No code duplication
 
-- [ ] **Protocol Documentation**
-  - [ ] Complete `protocol.md`  
-  - [ ] Explain design choices (e.g. why TCP, message format, etc.)
+- [x] **Protocol Documentation**
+  - [x] Complete `protocol.md` with all message types
+  - [x] Design choices explained
+  - [x] Realistic scenario walkthrough
+  - [x] Example messages for all operations
 
-- [ ] **Team & Process**
-  - [ ] Use Git throughout development  
-  - [ ] Commit and document all individual contributions  
-  - [ ] Describe sprints and roles in project documentation  
-  - [ ] Each member contributes both to code and documentation
-
----
-
-## ⚙️ Bonus / Advanced Features (Optional)
-
-- [ ] **Fault Tolerance**
-  - Handle reconnections and message buffering  
-
-- [ ] **Data Encryption**
-  - Add basic encryption to transmitted data  
-
-- [ ] **Automatic Address Assignment**
-  - Implement basic DHCP-like node address system  
-
-- [ ] **File or Image Transfer**
-  - Support simple file exchange between nodes  
+- [x] **Team & Process**
+  - [x] Git used throughout development
+  - [x] All contributions documented
+  - [x] Sprint reports in Scrum-Meetings.md
+  - [x] Individual roles defined in Home.md
+  - [x] GitHub Wiki maintained
 
 ---
 
-### 🏁 Final Review
-- [ ] All core functionality tested
-- [ ] Protocol documented clearly
-- [ ] Team contributions visible on GitHub
-- [ ] Presentation/demo prepared
+## ⚙️ Advanced Features
+
+- [x] **Real-time Updates**
+  - [x] Subscription-based sensor updates
+  - [x] Broadcast to all subscribed clients
+
+- [x] **Physics Simulation**
+  - [x] Realistic environment model
+  - [x] Actuator effects on sensors
+  - [x] Temperature: affected by fan, CO₂, window
+  - [x] Humidity: affected by pump, fan, window
+  - [x] Light: affected by window position
+  - [x] pH: affected by pump, CO₂
+
+- [x] **Statistics Dashboard**
+  - [x] Average values across nodes
+  - [x] Bar charts for visualization
+  - [x] Color-coded status indicators
+
+
+- [ ] **Historical Data** (Future)
+  - [ ] SQLite database
+  - [ ] Data export (CSV/Excel)
+
+---
+
+## 📊 Testing Status
+
+- [x] Manual testing completed
+- [x] Multi-client testing (3+ concurrent)
+- [x] Stress testing (10+ nodes)
+- [ ] Unit tests (Future)
+- [ ] Integration tests (Future)
+
+---
+
+## 🎬 Final Review
+
+- [x] All core functionality tested
+- [x] Protocol documented clearly
+- [x] Team contributions visible on GitHub
+- [ ] Video presentation/demo (In Progress)
+
+---
+
+✅ **Project Status: READY FOR SUBMISSION**
+- All fundamental requirements met
+- Advanced features implemented
+- Documentation complete
+- Code quality verified
 
 ---
 
