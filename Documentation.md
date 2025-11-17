@@ -6,7 +6,7 @@
 - [Protocol Specification](../protocol/protocol.md)
 - [User Manual](#user-manual)
 - [API Documentation](#api-documentation)
-- [Scrum Meetings](./Scrum-Meetings.md)
+- [Scrum Meetings](https://github.com/vebjomy/Project-Greenhouse/wiki/Scrum-Meetings#scrum-meetings)
 
 ---
 
