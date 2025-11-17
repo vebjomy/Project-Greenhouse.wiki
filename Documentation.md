@@ -239,7 +239,7 @@ api.sendCommand("node-1", "fan", "set", Map.of("on", true)).join();
 ---
 
 ## 📅 Scrum Meetings
-- [Scrum Overview](https://github.com/vebjomy/Project-Greenhouse/wiki/Scrum-Meetings)
+- [Scrum Overview](https://github.com/vebjomy/Project-Greenhouse/wiki/Scrum-Meetings#scrum-meetings)
 
 ---
 
