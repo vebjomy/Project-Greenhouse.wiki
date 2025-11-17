@@ -52,28 +52,65 @@ A **Control Panel** will allow farmers to monitor environmental data and send co
 
 ## 🧩 System Overview
 ### 🧩 System Architecture
+
 The system consists of **three main components**:
 
-| Component | Description |
-|------------|-------------|
-| **Sensor/Actuator Node** | Simulates environmental data such as temperature, humidity, pH, and light intensity. Can receive actuator commands (e.g., open window, start fan). |
-| **Control Panel Node** | Displays sensor data and allows users to send control commands to specific nodes. |
-| **Server Node** | Routes communication between multiple sensors and control panels, logs messages, and ensures scalability. |
+| Component | Description | Technology |
+|-----------|-------------|------------|
+| **Server** | Central hub managing all greenhouse nodes, simulates sensors, handles real-time data distribution | Java, TCP Sockets, Multi-threaded |
+| **Client (Control Panel)** | JavaFX-based GUI application for monitoring and controlling greenhouse nodes | JavaFX 20, Jackson JSON |
+| **Protocol Layer** | Shared DTOs and message codec for client-server communication | JSON over TCP, newline-delimited |
 
+### 🌐 Communication Architecture
+```
+┌─────────────┐         TCP/5555          ┌─────────────┐
+│   Client    │◄────────────────────────►│   Server    │
+│  (JavaFX)   │   JSON Messages          │   (Java)    │
+└─────────────┘   (subscribe/push)       └─────────────┘
+                                                  │
+                                                  ▼
+                                          ┌───────────────┐
+                                          │ SensorEngine  │
+                                          │ (Simulation)  │
+                                          └───────────────┘
+```
 
-### 💻 Technical Requirements
+### 💻 Technical Stack
 
-Hardware Requirements 
-Non-functional Requirements
-### 🌐 Communication
-All communication occurs over **TCP sockets** using a **custom application-layer protocol** designed by the team.  
-The protocol defines how nodes exchange messages, handle errors, and maintain reliable data flow.
+**Server Side:**
+- Java 21
+- TCP Server Socket (port 5555)
+- Multi-threaded client handling
+- Real-time sensor simulation
+- JSON-based user authentication (users.json)
+
+**Client Side:**
+- JavaFX 20 (GUI framework)
+- Jackson 2.17.0 (JSON processing)
+- Asynchronous API
+- Property-based reactive UI updates
+
+**Protocol:**
+- Transport: TCP/IP
+- Port: 5555
+- Format: JSON
+- Encoding: UTF-8
+
+### 🌱 Data Flow Model
+
+The system uses a **hybrid push/pull model**:
+
+1. **Pull (Initial)**: Client requests topology via `get_topology`
+2. **Push (Real-time)**: Server broadcasts `sensor_update` messages to subscribed clients
+3. **Command**: Client sends actuator commands (`fan`, `water_pump`, `co2`, `window`)
 
 ### 🧠 Example Data Flow
 1. Sensor node generates simulated data.  
 2. Data is sent to the control panel node via TCP.  
 3. The control panel visualizes the data.  
-4. User sends a command (e.g., turn on heater) back to the sensor node.  
+4. User sends a command (e.g., turn on heater) back to the sensor node. 
+
+
 
 ### 🪶 Features
 - Multi-node support  
