@@ -36,7 +36,7 @@ The roles are clearly defined based on project necessities and individual contri
 |---------|-------------|-------------|
 | **Vebjørn** | **Server Lead & Simulation Architect** | **Core System Architecture**, Server Implementation, **Environment Simulator Logic**, Node Management, Server-Side Command Execution. |
 | **Dymitri** | **Network Engineer & Data Lead** | **Network Protocol Specification**, Server-side **User Authentication**, **Information Logging**, Simulation Scenarios. |
-| **Eyob** | **Documentation Lead & User System** | **User Class Logic** (Authentication, Roles), **Database Structure** definition, **Diagrams & Presentations**, Project Documentation. |
+| **Eyob** | **Documentation Lead & User System** | **User Class Logic** (Authentication, Roles), **Database Structure** definition, Client side **User Authentication** & communication, **Diagrams & Presentations**, Project Documentation. |
 | **Arkadii** | **GUI Lead & Client Developer** | **GUI Development** (UI/UX), **Client Logic**, Server Connection Handling, Client Command/Terminal System. |
 
 ### 2. Initial Work Breakdown
@@ -309,7 +309,7 @@ The roles are clearly defined based on project necessities and individual contri
 |---------|-------------|
 | **Vebjørn** | **Client API Refactoring** and **Command Execution** (S4-001, S4-006) |
 | **Dymitri** | **Simulator Scenario Logic** implementation (S4-002) |
-| **Eyob** | **User Login/Role management** in GUI (S4-004) |
+| **Eyob** | **User Login/Register management** in GUI & **UI and Server Communication** (S4-004, S4-007) |
 | **Arkadii** | **GUI Online Status** and **Command Sending Logic** (S4-003, S4-005) |
 
 ### 2. Work Progress: Issues Planned vs. Completed
@@ -323,6 +323,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Dymitri*
 * **[S4-005]:** Implement client-side logic to send commands. - *Arkadii*
 * **[S4-006]:** Implement server-side command parsing and execution. - *Vebjørn*
+* **[S4-007]:** Implement client-side UI with Server Communication. - *Eyob*
 
 ### 3. Retrospective
 
@@ -357,6 +358,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Completed by Dymitri*
 * **[S4-005]:** Implement client-side logic to send commands. - *Completed by Arkadii*
 * **[S4-006]:** Implement server-side command parsing and execution. - *Completed by Vebjørn*
+* **[S4-007]:** Implement client-side UI with Server Communication. - *Eyob*
 
 **Planned Issues for Sprint 5:**
 * **[S5-001]:** Implement **data retrieval logic** (e.g., GetLastValues) from log files for statistics. *(Assigned to Dymitri)*
