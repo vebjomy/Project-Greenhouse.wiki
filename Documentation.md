@@ -143,6 +143,10 @@ cd Server
 mvn exec:java -Dexec.mainClass="server.ServerApp"
 # Server starts on 127.0.0.1:5555
 ```
+Alternatively, if running the Jar file (version number may vary):
+```bash
+java -jar ./Server-1.0.jar
+```
 
 **2. Client Launch:**
 ```bash
@@ -150,6 +154,7 @@ mvn exec:java -Dexec.mainClass="server.ServerApp"
 cd Client
 mvn javafx:run
 ```
+Or run the pre-built Jar distribution of the client. A Java runtime environment must be installed in order to run the application.
 
 **3. First Login:**
 - Enter server IP: `127.0.0.1` (default)
