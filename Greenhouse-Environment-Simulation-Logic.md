@@ -77,26 +77,60 @@
 
 ---
 
-## 🎯 Control Strategies
+## 🎯 Complete Control Strategies
 
-### **To Increase Temperature:**
-- Close window
-- Turn on CO2
-- Turn off fan
+### **Temperature Control**
+| Goal | Action | Effect |
+|------|--------|---------|
+| **Increase Temperature** | Close window | Reduce heat loss |
+| | Turn on CO2 | Add heating |
+| | Turn off fan | Reduce cooling |
+| **Decrease Temperature** | Open window | Increase heat loss |
+| | Turn on fan | Accelerate cooling |
+| | Turn off CO2 | Remove heating source |
 
-### **To Decrease Temperature:**
-- Open window
-- Turn on fan
-- Turn off CO2
+### **Humidity Control**
+| Goal | Action | Effect |
+|------|--------|---------|
+| **Increase Humidity** | Turn on pump | Add moisture |
+| | Close window | Reduce ventilation |
+| | Turn off fan | Reduce air circulation |
+| **Decrease Humidity** | Turn off pump | Stop adding moisture |
+| | Open window | Increase ventilation |
+| | Turn on fan | Increase air circulation |
 
-### **To Increase Humidity:**
-- Turn on pump
-- Close window
-- Turn off fan
+### **Light Control**
+| Goal | Action | Effect |
+|------|--------|---------|
+| **Increase Light** | Open window | Maximum outside light |
+| | Wait for daytime | Natural light cycle |
+| **Decrease Light** | Close window | Minimum internal light |
+| | - | Nighttime occurs naturally |
 
-### **To Decrease Humidity:**
-- Turn off pump
-- Open window
-- Turn on fan
+### **pH Control**
+| Goal | Action | Effect |
+|------|--------|---------|
+| **Increase pH (more basic)** | Turn on pump | Move toward neutral (7.0) |
+| | Turn off CO2 | Stop acidification |
+| **Decrease pH (more acidic)** | Turn on CO2 | Move toward acidic (6.0) |
+| | Turn off pump | Stop neutralization |
 
-This logic creates realistic dynamics where user actions have predictable but complex consequences due to parameter interactions!
+### **Advanced Multi-Parameter Strategies**
+
+| Scenario | Optimal Actions | Reasoning |
+|----------|----------------|-----------|
+| **Hot & Humid** | Open window + Fan on | Maximize ventilation |
+| **Cold & Dry** | Close window + Pump on | Retain heat & add moisture |
+| **Optimal Growth** | Window half + CO2 on | Balance light & CO2 for photosynthesis |
+| **pH Correction** | Pump on + CO2 off/on | Fine-tune based on current pH |
+
+---
+
+## ⚠️ Important Notes
+
+- **Trade-offs**: Most actions affect multiple parameters simultaneously
+- **Time delays**: Changes occur gradually, not instantly
+- **External factors**: Outside temperature and light follow daily cycles
+- **No direct light control**: Light primarily depends on window state and time of day
+
+This comprehensive logic creates realistic greenhouse dynamics where optimal control requires understanding all parameter interactions!
