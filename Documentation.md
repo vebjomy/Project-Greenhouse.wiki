@@ -121,6 +121,17 @@ Client                    Server
 
 ---
 
+## 🏗 Build/compilation instructions
+The project uses Maven build system. Maven must be installed in order to compile the source code. 
+
+### Protocol
+Before the Client and Server modules can be compiled, the Protocol module must be installed. Open a terminal in the root directory of the project. Go to the "/protocol" directory. Run "mvn install".
+
+### Client/Server
+Go back to the root directory. Run "mvn package" in the "/server" and "/client" directory, respectively. This will produce executable jars in the target directories.
+
+---
+
 ## 📖 User Manual
 
 ### Getting Started
