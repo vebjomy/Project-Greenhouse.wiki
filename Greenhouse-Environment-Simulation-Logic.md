@@ -133,4 +133,10 @@
 - **External factors**: Outside temperature and light follow daily cycles
 - **No direct light control**: Light primarily depends on window state and time of day
 
+
+## 🕒 Real-Time Integration
+
+### **Real-World Time Synchronization**
+The simulation now integrates with actual real-time data for enhanced realism
+
 This comprehensive logic creates realistic greenhouse dynamics where optimal control requires understanding all parameter interactions!
