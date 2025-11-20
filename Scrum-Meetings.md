@@ -246,6 +246,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S3-005]:** Design **Terminal/Command system** GUI component. *(Assigned to Arkadii)*
 * **[S3-006]:** Finalize **Node Creation/Initialization logic**. *(Assigned to Vebjørn)*
 * **[S3-008]:** Complete **Protocol Specification document**. *(Assigned to Dymitri)*
+* **[S3-009]:** Enhance **Environment Simulator with scenario support**. *(Assigned to Arkadii)*
 
 ### 3. Retrospective
 
