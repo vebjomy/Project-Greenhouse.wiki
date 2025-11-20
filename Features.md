@@ -130,7 +130,7 @@
 - [x] All core functionality tested
 - [x] Protocol documented clearly
 - [x] Team contributions visible on GitHub
-- [ ] Video presentation/demo (In Progress)
+- [x] Video presentation/demo (In Progress)
 
 ---
 
