@@ -322,8 +322,8 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S4-004]:** Implement **User Login/Role management** in GUI. - *Completed by Eyob*
 
 **Issues In Progress:**
-* **[S4-001]:** Refactor Client API for server compatibility. - *Vebjørn*
-* **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Dymitri*
+* **[S4-001]:** Refactor Client API for server compatibility. - *Dmitry*
+* **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Arkadii*
 * **[S4-005]:** Implement client-side logic to send commands. - *Arkadii*
 * **[S4-006]:** Implement server-side command parsing and execution. - *Vebjørn*
 * **[S4-007]:** Implement client-side UI with Server Communication. - *Arkadii*
@@ -357,9 +357,9 @@ The roles are clearly defined based on project necessities and individual contri
 ### 2. Work Progress: Issues Planned vs. Completed
 
 **Issues Completed:**
-* **[S4-001]:** Refactor Client API for server compatibility. - *Completed by Vebjørn *
-* **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Completed by Dymitri*
-* **[S4-006]:** Implement server-side command parsing and execution. - *Completed by Dymitri*
+* **[S4-001]:** Refactor Client API for server compatibility. - *Completed by Dmitry *
+* **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Completed by Arkadii*
+* **[S4-006]:** Implement server-side command parsing and execution. - *Completed by Vebjørn*
 
 **Planned Issues for Sprint 5:**
 * **[S5-001]:** Implement **data retrieval logic** (e.g., GetLastValues) from log files for statistics. *(Assigned to Dymitri)*
