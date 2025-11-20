@@ -42,6 +42,10 @@ The Use Case Diagram defines the functional requirements and the boundaries of t
 <img width="1300" alt="Use Case" src="https://github.com/user-attachments/assets/be3e5892-025f-47d0-a823-4c1d6e9c458d" />
 
 #### ⚙️ Class Diagram
+Server module Class Diagram
+<img width="1270" height="612" alt="image" src="https://github.com/user-attachments/assets/98d288fc-84da-4546-bf5d-59bcc585cdf9" />
+
+
 Illustrates relationships between major classes in the code.  
 
 <img src="https://github.com/user-attachments/assets/fa2b2f24-8698-47dc-9797-2e7b17ca1f6c" width="1300px" alt="class diagram exempel" />
