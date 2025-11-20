@@ -35,9 +35,9 @@ The roles are clearly defined based on project necessities and individual contri
 | Member | Role & Core Focus Area | Rationale (Revised to reflect actual project focus) |
 |---------|-------------|-------------|
 | **Vebjørn** | **Server Lead & Simulation Architect** | **Core System Architecture**, Server Implementation, **Environment Simulator Logic**, Node Management, Server-Side Command Execution. |
-| **Dymitri** | Network Engineer & Data Lead, Documentation Lead| **Network Protocol Specification**, Server-side **User Authentication**, **Information Logging**,  Project Documentation|
+| **Dymitri** | Network Engineer & Data Lead, Documentation Lead| **Network Protocol Specification**, Server-side **User Authentication**, **Information Logging**,  Project Documentation,  Simulation Scenarios.|
 | **Eyob** | **User System** & Documentation Lead | **User Class Logic** (Authentication, Roles), **Database Structure** definition, Client side **User Authentication** & communication |
-| **Arkadii** | **GUI Lead & Client Developer, Documentation Lead** | **GUI Development** (UI/UX), **Client Logic**, Server Connection Handling, Client Command/Terminal System.**Diagrams & Presentations**, Project Documentation, Simulation Scenarios.  |
+| **Arkadii** | **GUI Lead & Client Developer, Documentation Lead** | **GUI Development** (UI/UX), **Client Logic**, Client Command/Terminal System.**Diagrams & Presentations**, Project Documentation, Simulation Scenarios.  |
 
 ### 2. Initial Work Breakdown
 
