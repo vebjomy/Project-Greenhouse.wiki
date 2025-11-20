@@ -43,8 +43,8 @@ The roles are clearly defined based on project necessities and individual contri
 
 **Issues Completed:**
 * **[Issue-1]:** Finalize project structure on GitHub (main branches, `.gitignore`). - *Completed by Dymitri*
-* **[Issue-2]:** Create Issue Board and define basic workflow (To Do, In Progress, Done). - *Completed by Eyob*
-* **[Issue-3]:** Create basic Wiki structure and templates for future documentation. - *Completed by Arkadii*
+* **[Issue-2]:** Create Issue Board and define basic workflow (To Do, In Progress, Done). - *Completed by Arkadii*
+* **[Issue-3]:** Create basic Wiki structure and templates for future documentation. - *Completed by Dymitry*
 * **[Issue-4]:** Define the final **Tech Stack** (Programming Language, GUI Library, DB Choice). - *Completed by Vebjørn*
 
 ### 3. Retrospective 
@@ -113,7 +113,7 @@ The roles are clearly defined based on project necessities and individual contri
 
 **Issues Completed:**
 * **[S1-002]:** Implement the core **EnvironmentSimulator** logic to output random values. - *Completed by Vebjørn*
-* **[S1-003]:** Complete and document the high-level **Project Architecture Outline**. - *Completed by Eyob*
+* **[S1-003]:** Complete and document the high-level **Project Architecture Outline**. - *Completed by Arkadii*
 * **[S1-004]:** Create the first **non-functional GUI prototype**. - *Completed by Arkadii*
 * **[S1-005]:** Define the initial **Network Packet Structure**. - *Completed by Dymitri*
 
@@ -139,7 +139,7 @@ The roles are clearly defined based on project necessities and individual contri
 
 ---
 
-## 📅 Sprint 2 Planning Report (Revised)
+## 📅 Sprint 2 Planning Report
 
 - **Date of Meeting:** 17.10.2025
 - **Sprint Period:** 15.10.2025 – 21.10.2025
@@ -191,7 +191,9 @@ The roles are clearly defined based on project necessities and individual contri
 ### 2. Work Progress: Issues Planned vs. Completed
 
 **Issues Completed:**
-* **[S2-007]:** Implement **TCP server socket** with multiclient support. - *Completed by Vebjørn*
+* **[S2-007]:** Implement **TCP server socket** with multiclient support. - *Completed by Dymitri (with support from Vebjørn)*
+
+*
 * **[S2-009]:** **Merge GUI feature branch** into Main. - *Completed by Arkadii*
 
 **Issues Moving to Sprint 3:**
@@ -235,8 +237,9 @@ The roles are clearly defined based on project necessities and individual contri
 
 **Issues Completed:**
 * **[S3-001]:** Implement **User Authentication** on server side. - *Completed by Dymitri*
-* **[S3-002]:** Create **Node Data Structure**. - *Completed by Vebjørn*
-* **[S3-007]:** Finalize **User Roles** documentation. - *Completed by Eyob*
+* **[S3-002]:** Create **Node Data Structure**. - *Completed by Dymitri*
+* **[S3-004]:** Implement **Information Logging** to JSON files. - *Completed by Dymitri*
+* **[S3-006]:** Finalize **Node Creation/Initialization logic**. - *Completed by Vebjørn and Dymitri*
 
 **New Issues for Sprint 3:**
 * **[S3-004]:** Implement **Information Logging** to JSON files. *(Assigned to Dymitri)*
@@ -323,7 +326,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Dymitri*
 * **[S4-005]:** Implement client-side logic to send commands. - *Arkadii*
 * **[S4-006]:** Implement server-side command parsing and execution. - *Vebjørn*
-* **[S4-007]:** Implement client-side UI with Server Communication. - *Eyob*
+* **[S4-007]:** Implement client-side UI with Server Communication. - *Arkadii*
 
 ### 3. Retrospective
 
@@ -347,26 +350,24 @@ The roles are clearly defined based on project necessities and individual contri
 | Member | Focus Area |
 |---------|-------------|
 | **Vebjørn** | **Final System Testing** and Simulation parameter refinement |
-| **Dymitri** | **Statistics Data Retrieval** from log files |
-| **Eyob** | **User Management (Admin CRUD)** and final documentation review |
-| **Arkadii** | **Statistics View** development and UI polish |
+| **Dymitri** | **Statistics Data Retrieval** from log files,System Testing |
+| **Eyob** | **User Management (Admin CRUD)** and User test classes |
+| **Arkadii** | **Statistics View** development and UI polish, final documentation review, System Testing|
 
 ### 2. Work Progress: Issues Planned vs. Completed
 
 **Issues Completed:**
-* **[S4-001]:** Refactor Client API for server compatibility. - *Completed by Vebjørn*
+* **[S4-001]:** Refactor Client API for server compatibility. - *Completed by Vebjørn *
 * **[S4-002]:** Implement 3-Scenario Logic in EnvironmentSimulator. - *Completed by Dymitri*
-* **[S4-005]:** Implement client-side logic to send commands. - *Completed by Arkadii*
-* **[S4-006]:** Implement server-side command parsing and execution. - *Completed by Vebjørn*
-* **[S4-007]:** Implement client-side UI with Server Communication. - *Eyob*
+* **[S4-006]:** Implement server-side command parsing and execution. - *Completed by Dymitri*
 
 **Planned Issues for Sprint 5:**
 * **[S5-001]:** Implement **data retrieval logic** (e.g., GetLastValues) from log files for statistics. *(Assigned to Dymitri)*
 * **[S5-002]:** Create and populate the **Statistics View** (charts/graphs) in the GUI. *(Assigned to Arkadii)*
 * **[S5-003]:** Implement **User Management features** in the Users View (CRUD for Admin users). *(Assigned to Eyob)*
 * **[S5-004]:** Conduct **End-to-End System Testing** (Server, Client, Protocol, Scenarios). *(Assigned to Vebjørn)*
-* **[S5-005]:** Finalize and review all **Wiki documentation** and diagrams. *(Assigned to Eyob)*
-* **[S5-006]:** Prepare **Final Project Presentation/Video** materials. *(Assigned to Eyob and Arkadii)*
+* **[S5-005]:** Finalize and review all **Wiki documentation** and diagrams. *(Assigned to Arkadii and Eyob)*
+* **[S5-006]:** Prepare **Final Project Presentation/Video** materials. *(Assigned to Arkadii)*
 
 ### 3. Retrospective
 
@@ -390,20 +391,17 @@ The roles are clearly defined based on project necessities and individual contri
 | Member | Focus Area |
 |---------|-------------|
 | **Vebjørn** | **System Testing** and bug fixes |
-| **Dymitri** | **Statistics Data Retrieval** and final data integrity checks |
-| **Eyob** | **Documentation Finalization** and Presentation Prep |
-| **Arkadii** | **Statistics View** polish and minor UI bug fixes |
+| **Dymitri** | **Statistics Data Retrieval , Documentation Finalization** and final data integrity checks |
+| **Eyob** | **Documentation** and test classes |
+| **Arkadii** | **Statistics View, Documentation Finalization polish and minor UI bug fixes,presentation Prep |
 
 ### 2. Work Progress: Issues Planned vs. Completed
 
 **Issues Completed:**
 * **[S5-001]:** Implement data retrieval logic from log files for statistics. - *Completed by Dymitri*
-* **[S5-002]:** Create and populate the Statistics View (charts/graphs) in the GUI. - *Completed by Arkadii*
-* **[S5-003]:** Implement User Management features in the Users View (CRUD for Admin users). - *Completed by Eyob*
 * **[S5-004]:** Conduct End-to-End System Testing. - *Completed by Vebjørn*
-* **[S5-005]:** Finalize and review all Wiki documentation and diagrams. - *Completed by Eyob*
-* **[S5-006]:** Prepare Final Project Presentation/Video materials. - *Completed by Eyob and Arkadii*
-
+* **[S5-005]:** Finalize and review all Wiki documentation and presentation. - *Completed by Arkadii)*
+* **[S5-006]:** Diagrams. - *Completed by Eyob*
 ### 3. Retrospective
 
 **What Went Well:**
