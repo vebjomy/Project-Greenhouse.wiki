@@ -396,7 +396,7 @@ The roles are clearly defined based on project necessities and individual contri
 | **Vebjørn** | **System Testing** and bug fixes |
 | **Dymitri** | **Statistics Data Retrieval , Documentation Finalization** and final data integrity checks |
 | **Eyob** | **Documentation** and test classes |
-| **Arkadii** | **Statistics View, Documentation Finalization polish and minor UI bug fixes,presentation Prep |
+| **Arkadii** | Statistics View, Documentation Finalization polish and minor UI bug fixes,presentation Prep |
 
 ### 2. Work Progress: Issues Planned vs. Completed
 
