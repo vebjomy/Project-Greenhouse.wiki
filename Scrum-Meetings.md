@@ -400,7 +400,7 @@ The roles are clearly defined based on project necessities and individual contri
 **Issues Completed:**
 * **[S5-001]:** Implement data retrieval logic from log files for statistics. - *Completed by Dymitri*
 * **[S5-004]:** Conduct End-to-End System Testing. - *Completed by Vebjørn*
-* **[S5-005]:** Finalize and review all Wiki documentation and presentation. - *Completed by Arkadii)*
+* **[S5-005]:** Finalize and review all Wiki documentation and presentation. - *Completed by Arkadii*
 * **[S5-006]:** Diagrams. - *Completed by Eyob*
 ### 3. Retrospective
 
