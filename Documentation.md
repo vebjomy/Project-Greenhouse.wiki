@@ -180,7 +180,7 @@ Or run the pre-built Jar distribution of the client. A Java runtime environment 
 **Activity Log:**
 - Right panel shows all actions
 - Timestamped entries
-- Clear/Update/Save options
+- Clear and Save options
 
 ### Admin Features
 
