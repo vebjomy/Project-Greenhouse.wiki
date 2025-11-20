@@ -369,6 +369,8 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S5-004]:** Conduct **End-to-End System Testing** (Server, Client, Protocol, Scenarios). *(Assigned to Vebjørn)*
 * **[S5-005]:** Finalize and review all **Wiki documentation** and diagrams. *(Assigned to Arkadii and Eyob)*
 * **[S5-006]:** Prepare **Final Project Presentation/Video** materials. *(Assigned to Arkadii)*
+* **[S5-007]:** Prepare **ErrorMSG** . *(Assigned to Dymitri)*
+
 
 ### 3. Retrospective
 
