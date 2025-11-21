@@ -278,6 +278,7 @@ The roles are clearly defined based on project necessities and individual contri
 
 **Issues Completed:**
 * **[S3-004]:** Implement **Information Logging** to JSON files. - *Completed by Dymitri*
+* **[S3-007]:** Finalize **User Roles** documentation. - *Completed by Eyob*
 * **[S3-005]:** Design **Terminal/Command system** GUI component. - *Completed by Arkadii*
 * **[S3-006]:** Finalize **Node Creation/Initialization logic**. - *Completed by Vebjørn*
 * **[S3-008]:** Complete **Protocol Specification document**. - *Completed by Dymitri*
@@ -289,6 +290,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S4-004]:** Implement **User Login/Role management** in GUI. *(Assigned to Eyob)*
 * **[S4-005]:** Implement client-side logic to **send commands** (e.g., node creation/delete) to the server. *(Assigned to Arkadii)*
 * **[S4-006]:** Implement server-side **command parsing and execution** (e.g., create/delete node from client command). *(Assigned to Vebjørn)*
+* **[S4-008]:** Implement client-side request and response with Server Communication on authentications. - completed by *Eyob*
 
 ### 3. Retrospective
 
@@ -313,7 +315,7 @@ The roles are clearly defined based on project necessities and individual contri
 |---------|-------------|
 | **Vebjørn** | **Client API Refactoring** and **Command Execution** (S4-001, S4-006) |
 | **Dymitri** | **Simulator Scenario Logic** implementation (S4-002) |
-| **Eyob** | **User Login/Register management** in GUI & **UI and Server Communication** (S4-004, S4-007) |
+| **Eyob** | **User Login/Register management** in GUI & **UI and Server Communication** (S4-004, S4-008) |
 | **Arkadii** | **GUI Online Status** and **Command Sending Logic** (S4-003, S4-005) |
 
 ### 2. Work Progress: Issues Planned vs. Completed
@@ -328,6 +330,7 @@ The roles are clearly defined based on project necessities and individual contri
 * **[S4-005]:** Implement client-side logic to send commands. - *Arkadii*
 * **[S4-006]:** Implement server-side command parsing and execution. - *Vebjørn*
 * **[S4-007]:** Implement client-side UI with Server Communication. - *Arkadii*
+* **[S4-008]:** Implement client-side request and response with Server Communication on authentications. - completed by *Eyob*
 
 ### 3. Retrospective
 
@@ -402,6 +405,7 @@ The roles are clearly defined based on project necessities and individual contri
 
 **Issues Completed:**
 * **[S5-001]:** Implement data retrieval logic from log files for statistics. - *Completed by Dymitri*
+* **[S5-003]:** Implement User Management features in the Users View (CRUD for Admin users). - *Completed by Eyob*
 * **[S5-004]:** Conduct End-to-End System Testing. - *Completed by Vebjørn*
 * **[S5-005]:** Finalize and review all Wiki documentation and presentation. - *Completed by Arkadii*
 * **[S5-006]:** Diagrams. - *Completed by Eyob*
