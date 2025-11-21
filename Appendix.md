@@ -44,7 +44,7 @@ The Use Case Diagram defines the functional requirements and the boundaries of t
 #### ⚙️ Class Diagram
 Server module Class Diagram
 
-<img width="2000" height="1000" alt="server class diagram" src="https://github.com/user-attachments/assets/359155e1-1a87-46ea-82e9-1aefccaa84d4" />
+<img width="2000" alt="server class diagram" src="https://github.com/user-attachments/assets/359155e1-1a87-46ea-82e9-1aefccaa84d4" />
 
 
 Illustrates relationships between major classes in the code.  
@@ -55,9 +55,9 @@ Illustrates relationships between major classes in the code.
 #### 📈 Sequence Diagram  
 This diagram details the time-ordered flow of messages required to fetch and display sensor data. It highlights the socket communication required for data transfer.
 
-<img width="2479" height="1039" alt="image" src="https://github.com/user-attachments/assets/53cf070f-8b06-4f91-a7be-5cac98ea5a30" />
+<img width="1300" alt="image" src="https://github.com/user-attachments/assets/53cf070f-8b06-4f91-a7be-5cac98ea5a30" />
 
-<img width="1225" height="647" alt="Sequence diagram" src="https://github.com/user-attachments/assets/9f59a035-fd68-453f-b504-bba003b7bcd8" />
+<img width="1225" alt="Sequence diagram" src="https://github.com/user-attachments/assets/9f59a035-fd68-453f-b504-bba003b7bcd8" />
 
 
 
