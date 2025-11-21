@@ -7,7 +7,7 @@ We used AI not to generate content from scratch, but to **enhance, refine, and a
 
 ## 📚 Documentation Enhancement
 
-AI helped transform raw documentation into **clear, professional, and well-structured** resources.
+AI helped transform documentation into **clear, professional, and well-structured** resources.
 
 - **🔄 Text Structure & Flow**  
   Improved logical flow and coherence of documentation.
