@@ -46,14 +46,19 @@ Server module Class Diagram
 
 <img width="2000" alt="server class diagram" src="https://github.com/user-attachments/assets/359155e1-1a87-46ea-82e9-1aefccaa84d4" />
 
+Protocol module Diagram
 
-Illustrates relationships between major classes in the code.  
+<img width="1443" height="1279" alt="protocol class diagram" src="https://github.com/user-attachments/assets/2e5a2812-e5c4-476e-8b18-d7ab8096a40b" />
+
+
+
+Illustrates relationships between major classes and in the code.  
 
 
 
 
 #### 📈 Sequence Diagram  
-This diagram details the time-ordered flow of messages required to fetch and display sensor data. It highlights the socket communication required for data transfer.
+This diagrams details the time-ordered flow of messages required to fetch and display sensor data  and user authentication and request and response between server and client. They highlights the socket communication required for data transfer and user authentication process.
 
 <img width="1225" alt="Sequence diagram" src="https://github.com/user-attachments/assets/9f59a035-fd68-453f-b504-bba003b7bcd8" />
 
