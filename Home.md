@@ -155,7 +155,7 @@ The system uses a **hybrid push/pull model**:
 | Vebjørn Otneim Myklebust | Developer |Backend |
 | Dymitri Daniel Thorgeirsson | Developer |Backend and Documentation|
 | Eyob Mengsteab Berhane | Developer |Backend and Documentation|
-| Arkadii Navrotskyi(10039)| Scrum Master/Developer |Backend and Frontend|
+| Arkadii Navrotskyi (10039)| Scrum Master/Developer |Backend and Frontend|
 
 ### 🧩 Collaboration
 
