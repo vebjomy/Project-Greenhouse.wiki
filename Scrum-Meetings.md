@@ -19,7 +19,7 @@ We opted for the Scrum framework and its meetings to promote daily transparency,
 | Vebjørn Otneim Myklebust | Developer |
 | Dymitri Daniel Thorgeirsson | Developer |
 | Eyob Mengsteab Berhane | Developer |
-| Arkadii Navrotskyi | Scum Master/Developer |
+| Arkadii Navrotskyi | Scrum Master/Developer |
 
 ---
 ---
