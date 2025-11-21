@@ -48,7 +48,7 @@ Server module Class Diagram
 
 Protocol module Diagram
 
-<img width="1443" height="1279" alt="protocol class diagram" src="https://github.com/user-attachments/assets/2e5a2812-e5c4-476e-8b18-d7ab8096a40b" />
+<img width="2000" alt="protocol class diagram" src="https://github.com/user-attachments/assets/2e5a2812-e5c4-476e-8b18-d7ab8096a40b" />
 
 
 
