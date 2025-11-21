@@ -61,7 +61,7 @@ This diagram details the time-ordered flow of messages required to fetch and dis
 
 
 
-<img width="2861" height="1317" alt="Sequence Diagram " src="https://github.com/user-attachments/assets/9159c594-a165-4b24-aebd-3e149aa1333b" />
+<img width="2861" alt="Sequence Diagram " src="https://github.com/user-attachments/assets/9159c594-a165-4b24-aebd-3e149aa1333b" />
 
 
 
