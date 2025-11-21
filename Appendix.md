@@ -55,11 +55,6 @@ Illustrates relationships between major classes in the code.
 #### 📈 Sequence Diagram  
 This diagram details the time-ordered flow of messages required to fetch and display sensor data. It highlights the socket communication required for data transfer.
 
-<img src="file:///C:/Users/MyPC1/Documents/[diagram.svg](file:///C:/Users/MyPC1/Documents/diagram.svg)" width="100%" />
-
-
-<img width="2861" height="1317" alt="image" src="https://github.com/user-attachments/assets/1e10c82d-bf4f-44fb-aef9-2d160e56028f" />
-
 <img width="1300"  alt="image" src="https://github.com/user-attachments/assets/45ab3f89-e6e5-4bae-9386-e8a9b187dc4b" />
 
 ---
