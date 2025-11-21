@@ -48,7 +48,6 @@ Server module Class Diagram
 
 Illustrates relationships between major classes in the code.  
 
-<img src="https://github.com/user-attachments/assets/fa2b2f24-8698-47dc-9797-2e7b17ca1f6c" width="1300px" alt="class diagram exempel" />
 
 
 
